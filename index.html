@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexaMart — Shop Smart. Live Better.</title>
+<meta name="description" content="NexaMart — 450 products, 15 categories, cash on delivery across Bangladesh. 20% off your first order with code BLACK20." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%9B%8D%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<!-- The offer bar on top, like the WooCommerce demo store. -->
+<!-- ----- ANNOUNCEMENT BAR PART ----- -->
+<div class="announcement-bar">🎉 <b>Free delivery</b> on orders over ৳2,000 &nbsp;•&nbsp; <b>BLACK20</b> = 20% off your first order &nbsp;•&nbsp; Cash on Delivery across Bangladesh</div>
+
+<!-- The header: menu + links left, logo in the middle, actions right, search below. -->
+<!-- ----- HEADER PART ----- -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="header-top">
+      <div class="header-left">
+        <button id="menuBtn" class="icon-btn" aria-label="Open menu">☰</button>
+        <nav class="header-nav">
+          <a href="#/" data-nav="home">🏠 Home</a>
+          <a href="#/all" data-nav="all">🛍️ All Products</a>
+          <a href="#/flash" data-nav="flash">⚡ Flash Sale</a>
+          <a href="#/orders" data-nav="orders">📦 My Orders</a>
+          <a href="#/profile" data-nav="profile" id="profileBtn" style="display:none">👤 Profile</a>
+          <a href="#/admin" data-nav="admin" id="adminLink" style="display:none">🛡️ Admin</a>
+          <a href="#/about" data-nav="about">ℹ️ About</a>
+          <a href="#/contact" data-nav="contact">✉️ Contact</a>
+        </nav>
+      </div>
+      <a class="logo" href="#/">
+        <span class="logo-mark">🛍️</span>
+        <span class="logo-text">Nexa<span class="logo-accent">Mart</span></span>
+      </a>
+      <div class="header-actions">
+        <button id="darkToggle" class="icon-btn" aria-label="Toggle dark mode">🌙 Dark Mode</button>
+        <button id="wishlistBtn" class="icon-btn" aria-label="Wishlist">❤️ <span id="wishlistCount" class="count-badge">0</span></button>
+        <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛒 Cart <span id="cartCount" class="count-badge">0</span></button>
+        <span id="userLabel"></span>
+        <button id="loginBtn" class="login-btn">Login / Sign Up</button>
+        <button id="logoutBtn" class="logout-btn" style="display:none">Logout</button>
+      </div>
+    </div>
+    <div class="header-search-row">
+      <div class="header-search">
+        <input id="headerSearch" type="search" name="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search products, brands, categories…" aria-label="Search products" />
+        <button id="headerSearchBtn" class="search-btn" aria-label="Search">🔍</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- The slide-in side menu (light, teal accents). -->
+<!-- ----- SIDEBAR PART ----- -->
+<div id="sidebarOverlay" class="sidebar-overlay"></div>
+<aside id="sidebar" class="sidebar" aria-label="Menu">
+  <div class="sidebar-profile">
+    <span id="sidebarAvatar" class="sidebar-avatar">?</span>
+    <div>
+      <p id="sidebarName" class="sidebar-name">Guest</p>
+      <p id="sidebarEmail" class="sidebar-email">Browse as guest</p>
+    </div>
+    <button id="sidebarClose" class="icon-btn" aria-label="Close menu">✕</button>
+  </div>
+  <nav class="sidebar-menu">
+    <a href="#/">🏠 Home</a>
+    <a href="#/orders">📦 My Orders</a>
+    <a href="#/track">🔎 Track Order</a>
+    <a href="#/profile">👤 Profile</a>
+    <a href="#/admin" id="sidebarAdminLink" style="display:none">🛡️ Admin Dashboard</a>
+    <a href="#/login" id="sidebarLoginLink">🔑 Login / Sign Up</a>
+    <a href="#/about">ℹ️ About Us</a>
+    <a href="#/contact">✉️ Contact Us</a>
+  </nav>
+  <p class="sidebar-heading">SHOP CATEGORIES</p>
+  <nav id="sidebarCategories" class="sidebar-categories"></nav>
+</aside>
+
+<!-- Every page is drawn here by the JavaScript files. -->
+<!-- ----- PAGE AREA PART ----- -->
+<main id="app" class="page-wrap">
+  <p class="loading-note">Loading NexaMart…</p>
+</main>
+
+<!-- The footer: About, quick links, contact, newsletter. -->
+<!-- ----- FOOTER PART ----- -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="footer-logo">🛍️ Nexa<span>Mart</span></p>
+      <p>Shop Smart. Live Better.</p>
+      <p>Best prices in Bangladesh, cash on delivery, and 20% off your first order with code BLACK20.</p>
+    </div>
+    <div>
+      <p class="footer-heading">Quick Links</p>
+      <nav class="footer-links">
+        <a href="#/">Home</a>
+        <a href="#/all">All Products</a>
+        <a href="#/flash">Flash Sale</a>
+        <a href="#/wishlist">My Wishlist</a>
+        <a href="#/track">Track Order</a>
+        <a href="#/about">About Us</a>
+        <a href="#/contact">Contact Us</a>
+      </nav>
+    </div>
+    <div>
+      <p class="footer-heading">Contact Us</p>
+      <p>📍 Mirpur, Dhaka 1216, Bangladesh<br />📞 01700-000000<br />✉️ support@nexamart.com<br />🕙 Open every day, 9 AM – 10 PM</p>
+      <p class="footer-heading" style="margin-top:14px">Delivery</p>
+      <p>Dhaka ৳80 (1–2 days)<br />Outside Dhaka ৳120 (2–4 days)</p>
+    </div>
+    <div class="footer-newsletter">
+      <p class="footer-heading">Newsletter</p>
+      <p>Get new offers and flash sales in your inbox.</p>
+      <form id="newsletterForm" class="newsletter-row">
+        <input id="newsletterEmail" type="email" placeholder="Your email address" aria-label="Email for newsletter" />
+        <button type="submit" class="primary-btn">Join</button>
+      </form>
+      <p id="newsletterMsg" class="newsletter-note"></p>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 NexaMart • Made for Bangladesh 🇧🇩</p>
+</footer>
+
+<!-- The login / sign-up box (a small pop-up). -->
+<!-- ----- LOGIN BOX PART ----- -->
+<div id="authModal" class="modal" style="display:none">
+  <div class="modal-card">
+    <button id="authClose" class="modal-close" aria-label="Close">✕</button>
+    <h2 id="authTitle">Login</h2>
+    <p id="authMsg" class="sub">Login to your NexaMart account</p>
+    <label>Your name<input id="authName" type="text" name="name" autocomplete="name" placeholder="Your name" style="display:none" /></label>
+    <label>Email<input id="authEmail" type="email" name="email" autocomplete="username" placeholder="you@example.com" /></label>
+    <label>Password<input id="authPassword" type="password" name="password" autocomplete="current-password" placeholder="Password (min 6 characters)" /></label>
+    <button id="authSubmit" class="full-btn">Login</button>
+    <button id="authToggle" class="link-btn">No account? Sign up</button>
+    <p id="authError" class="error"></p>
+  </div>
+</div>
+
+<!-- The slide-in cart panel. -->
+<!-- ----- CART PANEL PART ----- -->
+<div id="cartDrawer" class="drawer" style="display:none">
+  <div class="drawer-card">
+    <button id="closeCartBtn" class="modal-close" aria-label="Close cart">✕</button>
+    <h2>🛒 Your Cart</h2>
+    <div id="cartItems"></div>
+    <p id="cartTotal" class="cart-total"></p>
+    <label>Coupon code
+      <span class="coupon-row">
+        <input id="couponInput" placeholder="BLACK20" />
+        <button id="applyCouponBtn" class="secondary">Apply</button>
+      </span>
+    </label>
+    <p id="couponMsg"></p>
+    <button id="checkoutBtn" class="full-btn">Checkout →</button>
+  </div>
+</div>
+
+<!-- Quick view: a small product preview without leaving the page. -->
+<!-- ----- QUICK VIEW PART ----- -->
+<div id="quickViewModal" class="modal" style="display:none">
+  <div class="modal-card quick-view-card">
+    <button id="qvClose" class="modal-close" aria-label="Close quick view">✕</button>
+    <div id="qvContent"></div>
+  </div>
+</div>
+
+<!-- The checkout box. -->
+<!-- ----- CHECKOUT BOX PART ----- -->
+<div id="checkoutModal" class="modal" style="display:none">
+  <div class="modal-card">
+    <button id="checkoutClose" class="modal-close" aria-label="Close checkout">✕</button>
+    <h2>Checkout</h2>
+    <form id="checkoutForm">
+      <label>Full name<input name="name" required placeholder="Your full name" /></label>
+      <label>Phone<input name="phone" required placeholder="01XXXXXXXXX" /></label>
+      <label>Address<input name="address" required placeholder="House, road, area" /></label>
+      <label>District<input name="district" required placeholder="Dhaka" /></label>
+      <label>Delivery zone
+        <select name="zone">
+          <option value="dhaka">Inside Dhaka — ৳80 (1–2 days)</option>
+          <option value="outside">Outside Dhaka — ৳120 (2–4 days)</option>
+        </select>
+      </label>
+      <label>Payment
+        <select name="payment">
+          <option>Cash on Delivery</option>
+          <option>bKash</option>
+          <option>Nagad</option>
+          <option>Bank Transfer</option>
+        </select>
+      </label>
+      <div id="checkoutSummary" class="summary"></div>
+      <button type="submit" class="full-btn">Place Order</button>
+    </form>
+    <p id="checkoutMsg"></p>
+  </div>
+</div>
+
+<!-- Small pop-up messages (added to cart, saved, …). -->
+<!-- ----- TOAST PART ----- -->
+<div id="toastBox" class="toast-box" aria-live="polite"></div>
+
+<!-- No libraries, no frameworks — just these files, in order. -->
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
