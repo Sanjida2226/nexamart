@@ -40,7 +40,7 @@ export const PRODUCTS = [
     "sold": 919,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Q30 Black — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Q30 Black — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-02",
@@ -55,7 +55,7 @@ export const PRODUCTS = [
     "sold": 361,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Q30 White — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Q30 White — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-03",
@@ -70,7 +70,7 @@ export const PRODUCTS = [
     "sold": 2074,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Q30 Pink — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Q30 Pink — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-04",
@@ -85,7 +85,7 @@ export const PRODUCTS = [
     "sold": 2237,
     "stock": 31,
     "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&q=80&auto=format&fit=crop",
-    "description": "Apple AirPods Max — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apple AirPods Max — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-05",
@@ -100,7 +100,7 @@ export const PRODUCTS = [
     "sold": 31,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Bose QuietComfort 45 — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Bose QuietComfort 45 — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-06",
@@ -115,7 +115,7 @@ export const PRODUCTS = [
     "sold": 641,
     "stock": 18,
     "image": "https://images.unsplash.com/photo-1520170350707-b2da59970118?w=600&q=80&auto=format&fit=crop",
-    "description": "Audio-Technica Space One — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Audio-Technica Space One — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-07",
@@ -130,7 +130,7 @@ export const PRODUCTS = [
     "sold": 401,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Marshall Nova X — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Marshall Nova X — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-08",
@@ -145,7 +145,7 @@ export const PRODUCTS = [
     "sold": 1886,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=80&auto=format&fit=crop",
-    "description": "Beats Q20i — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Beats Q20i — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-09",
@@ -160,7 +160,7 @@ export const PRODUCTS = [
     "sold": 1205,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80&auto=format&fit=crop",
-    "description": "Skullcandy WH-CH720N — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Skullcandy WH-CH720N — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-10",
@@ -175,7 +175,7 @@ export const PRODUCTS = [
     "sold": 792,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo QuietComfort Ultra — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo QuietComfort Ultra — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-11",
@@ -190,7 +190,7 @@ export const PRODUCTS = [
     "sold": 331,
     "stock": 59,
     "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80&auto=format&fit=crop",
-    "description": "Haylou Major IV — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Haylou Major IV — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-12",
@@ -205,7 +205,7 @@ export const PRODUCTS = [
     "sold": 1499,
     "stock": 15,
     "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Hesh ANC — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Hesh ANC — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-13",
@@ -220,7 +220,7 @@ export const PRODUCTS = [
     "sold": 297,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Lenovo Soundcore Life — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Lenovo Soundcore Life — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-14",
@@ -235,7 +235,7 @@ export const PRODUCTS = [
     "sold": 1898,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1520170350707-b2da59970118?w=600&q=80&auto=format&fit=crop",
-    "description": "Edifier Echo Max — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Edifier Echo Max — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-15",
@@ -250,7 +250,7 @@ export const PRODUCTS = [
     "sold": 904,
     "stock": 48,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "SoundPEATS Life Q10 — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "SoundPEATS Life Q10 — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-16",
@@ -265,7 +265,7 @@ export const PRODUCTS = [
     "sold": 136,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore QuietComfort 45 — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore QuietComfort 45 — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-17",
@@ -280,7 +280,7 @@ export const PRODUCTS = [
     "sold": 2328,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80&auto=format&fit=crop",
-    "description": "Sony Momentum 4 — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sony Momentum 4 — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-18",
@@ -295,7 +295,7 @@ export const PRODUCTS = [
     "sold": 1884,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80&auto=format&fit=crop",
-    "description": "JBL Hesh Evo — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "JBL Hesh Evo — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-19",
@@ -310,7 +310,7 @@ export const PRODUCTS = [
     "sold": 1081,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80&auto=format&fit=crop",
-    "description": "Bose Space One — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Bose Space One — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-20",
@@ -325,7 +325,7 @@ export const PRODUCTS = [
     "sold": 903,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&q=80&auto=format&fit=crop",
-    "description": "Sennheiser Nova X — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sennheiser Nova X — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-21",
@@ -340,7 +340,7 @@ export const PRODUCTS = [
     "sold": 454,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Audio-Technica Q20i — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Audio-Technica Q20i — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-22",
@@ -355,7 +355,7 @@ export const PRODUCTS = [
     "sold": 265,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1520170350707-b2da59970118?w=600&q=80&auto=format&fit=crop",
-    "description": "Marshall WH-CH720N — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Marshall WH-CH720N — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-23",
@@ -370,7 +370,7 @@ export const PRODUCTS = [
     "sold": 2271,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Beats QuietComfort Ultra — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Beats QuietComfort Ultra — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-24",
@@ -385,7 +385,7 @@ export const PRODUCTS = [
     "sold": 2204,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=80&auto=format&fit=crop",
-    "description": "Skullcandy Major IV — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Skullcandy Major IV — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-25",
@@ -400,7 +400,7 @@ export const PRODUCTS = [
     "sold": 1785,
     "stock": 15,
     "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Hesh ANC — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Hesh ANC — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-26",
@@ -415,7 +415,7 @@ export const PRODUCTS = [
     "sold": 1083,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?w=600&q=80&auto=format&fit=crop",
-    "description": "Haylou Soundcore Life — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Haylou Soundcore Life — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-27",
@@ -430,7 +430,7 @@ export const PRODUCTS = [
     "sold": 1227,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Echo Max — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Echo Max — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-28",
@@ -445,7 +445,7 @@ export const PRODUCTS = [
     "sold": 666,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=600&q=80&auto=format&fit=crop",
-    "description": "Lenovo Life Q10 — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Lenovo Life Q10 — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-29",
@@ -460,7 +460,7 @@ export const PRODUCTS = [
     "sold": 2458,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Edifier Tune 760NC — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Edifier Tune 760NC — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "headphones-30",
@@ -475,7 +475,7 @@ export const PRODUCTS = [
     "sold": 1264,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1520170350707-b2da59970118?w=600&q=80&auto=format&fit=crop",
-    "description": "SoundPEATS HD 450BT — Headphones from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "SoundPEATS HD 450BT — Headphones from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-01",
@@ -490,7 +490,7 @@ export const PRODUCTS = [
     "sold": 355,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Liberty 4 NC — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Liberty 4 NC — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-02",
@@ -505,7 +505,7 @@ export const PRODUCTS = [
     "sold": 520,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&q=80&auto=format&fit=crop",
-    "description": "Apple Tune Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apple Tune Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-03",
@@ -520,7 +520,7 @@ export const PRODUCTS = [
     "sold": 2166,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600&q=80&auto=format&fit=crop",
-    "description": "Samsung Air 3 Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Samsung Air 3 Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-04",
@@ -535,7 +535,7 @@ export const PRODUCTS = [
     "sold": 828,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&q=80&auto=format&fit=crop",
-    "description": "JBL FreeBuds 5i — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "JBL FreeBuds 5i — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-05",
@@ -550,7 +550,7 @@ export const PRODUCTS = [
     "sold": 1799,
     "stock": 38,
     "image": "https://images.unsplash.com/photo-1610438235354-a6ae5528385c?w=600&q=80&auto=format&fit=crop",
-    "description": "Sony Soundcore A40 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sony Soundcore A40 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-06",
@@ -565,7 +565,7 @@ export const PRODUCTS = [
     "sold": 91,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?w=600&q=80&auto=format&fit=crop",
-    "description": "OnePlus Aria Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "OnePlus Aria Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-07",
@@ -580,7 +580,7 @@ export const PRODUCTS = [
     "sold": 246,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?w=600&q=80&auto=format&fit=crop",
-    "description": "Realme Zen Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Realme Zen Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-08",
@@ -595,7 +595,7 @@ export const PRODUCTS = [
     "sold": 2110,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&q=80&auto=format&fit=crop",
-    "description": "Xiaomi AirPods Pro 2 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Xiaomi AirPods Pro 2 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-09",
@@ -610,7 +610,7 @@ export const PRODUCTS = [
     "sold": 2343,
     "stock": 41,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo WF-1000XM5 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo WF-1000XM5 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-10",
@@ -625,7 +625,7 @@ export const PRODUCTS = [
     "sold": 784,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&q=80&auto=format&fit=crop",
-    "description": "Haylou GT Neo — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Haylou GT Neo — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-11",
@@ -640,7 +640,7 @@ export const PRODUCTS = [
     "sold": 1917,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Pixel Buds Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Pixel Buds Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-12",
@@ -655,7 +655,7 @@ export const PRODUCTS = [
     "sold": 408,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&q=80&auto=format&fit=crop",
-    "description": "Nothing Echo Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Nothing Echo Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-13",
@@ -670,7 +670,7 @@ export const PRODUCTS = [
     "sold": 1023,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1610438235354-a6ae5528385c?w=600&q=80&auto=format&fit=crop",
-    "description": "Google Pulse Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Google Pulse Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-14",
@@ -685,7 +685,7 @@ export const PRODUCTS = [
     "sold": 1145,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?w=600&q=80&auto=format&fit=crop",
-    "description": "Edifier Beat Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Edifier Beat Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-15",
@@ -700,7 +700,7 @@ export const PRODUCTS = [
     "sold": 2259,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?w=600&q=80&auto=format&fit=crop",
-    "description": "SoundPEATS Galaxy Buds 2 Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "SoundPEATS Galaxy Buds 2 Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-16",
@@ -715,7 +715,7 @@ export const PRODUCTS = [
     "sold": 387,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Air 3 Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Air 3 Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-17",
@@ -730,7 +730,7 @@ export const PRODUCTS = [
     "sold": 880,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Apple FreeBuds 5i — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apple FreeBuds 5i — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-18",
@@ -745,7 +745,7 @@ export const PRODUCTS = [
     "sold": 1604,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&q=80&auto=format&fit=crop",
-    "description": "Samsung Soundcore A40 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Samsung Soundcore A40 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-19",
@@ -760,7 +760,7 @@ export const PRODUCTS = [
     "sold": 2281,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600&q=80&auto=format&fit=crop",
-    "description": "JBL Aria Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "JBL Aria Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-20",
@@ -775,7 +775,7 @@ export const PRODUCTS = [
     "sold": 244,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&q=80&auto=format&fit=crop",
-    "description": "Sony Zen Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sony Zen Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-21",
@@ -790,7 +790,7 @@ export const PRODUCTS = [
     "sold": 210,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1610438235354-a6ae5528385c?w=600&q=80&auto=format&fit=crop",
-    "description": "OnePlus AirPods Pro 2 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "OnePlus AirPods Pro 2 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-22",
@@ -805,7 +805,7 @@ export const PRODUCTS = [
     "sold": 237,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?w=600&q=80&auto=format&fit=crop",
-    "description": "Realme WF-1000XM5 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Realme WF-1000XM5 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-23",
@@ -820,7 +820,7 @@ export const PRODUCTS = [
     "sold": 968,
     "stock": 30,
     "image": "https://images.unsplash.com/photo-1608156639585-b3a032ef9689?w=600&q=80&auto=format&fit=crop",
-    "description": "Xiaomi GT Neo — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Xiaomi GT Neo — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-24",
@@ -835,7 +835,7 @@ export const PRODUCTS = [
     "sold": 2440,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Pixel Buds Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Pixel Buds Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-25",
@@ -850,7 +850,7 @@ export const PRODUCTS = [
     "sold": 2146,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Haylou Echo Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Haylou Echo Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-26",
@@ -865,7 +865,7 @@ export const PRODUCTS = [
     "sold": 982,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Pulse Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Pulse Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-27",
@@ -880,7 +880,7 @@ export const PRODUCTS = [
     "sold": 1300,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=600&q=80&auto=format&fit=crop",
-    "description": "Nothing Beat Buds — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Nothing Beat Buds — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-28",
@@ -895,7 +895,7 @@ export const PRODUCTS = [
     "sold": 2311,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=600&q=80&auto=format&fit=crop",
-    "description": "Google Galaxy Buds 2 Pro — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Google Galaxy Buds 2 Pro — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-29",
@@ -910,7 +910,7 @@ export const PRODUCTS = [
     "sold": 1434,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1610438235354-a6ae5528385c?w=600&q=80&auto=format&fit=crop",
-    "description": "Edifier Buds Pro 2 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Edifier Buds Pro 2 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "earbuds-30",
@@ -925,7 +925,7 @@ export const PRODUCTS = [
     "sold": 2230,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1598331668826-20cecc596b86?w=600&q=80&auto=format&fit=crop",
-    "description": "SoundPEATS Nord Buds 2 — Earbuds from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "SoundPEATS Nord Buds 2 — Earbuds from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-01",
@@ -940,7 +940,7 @@ export const PRODUCTS = [
     "sold": 2171,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80&auto=format&fit=crop",
-    "description": "Apple Watch Series 9 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apple Watch Series 9 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-02",
@@ -955,7 +955,7 @@ export const PRODUCTS = [
     "sold": 429,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80&auto=format&fit=crop",
-    "description": "Samsung Watch GT 4 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Samsung Watch GT 4 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-03",
@@ -970,7 +970,7 @@ export const PRODUCTS = [
     "sold": 641,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&q=80&auto=format&fit=crop",
-    "description": "Amazfit ColorFit Pro 5 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Amazfit ColorFit Pro 5 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-04",
@@ -985,7 +985,7 @@ export const PRODUCTS = [
     "sold": 1086,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600&q=80&auto=format&fit=crop",
-    "description": "Huawei Watch Fit 3 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Huawei Watch Fit 3 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-05",
@@ -1000,7 +1000,7 @@ export const PRODUCTS = [
     "sold": 383,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80&auto=format&fit=crop",
-    "description": "Xiaomi Watch 4 Pro — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Xiaomi Watch 4 Pro — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-06",
@@ -1015,7 +1015,7 @@ export const PRODUCTS = [
     "sold": 540,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&q=80&auto=format&fit=crop",
-    "description": "Realme Watch Series 9 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Realme Watch Series 9 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-07",
@@ -1030,7 +1030,7 @@ export const PRODUCTS = [
     "sold": 1756,
     "stock": 40,
     "image": "https://images.unsplash.com/photo-1622434641406-a158123450f9?w=600&q=80&auto=format&fit=crop",
-    "description": "Haylou Watch GT 4 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Haylou Watch GT 4 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-08",
@@ -1045,7 +1045,7 @@ export const PRODUCTS = [
     "sold": 615,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo ColorFit Pro 5 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo ColorFit Pro 5 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-09",
@@ -1060,7 +1060,7 @@ export const PRODUCTS = [
     "sold": 1765,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80&auto=format&fit=crop",
-    "description": "Noise Watch Fit 3 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Noise Watch Fit 3 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-10",
@@ -1075,7 +1075,7 @@ export const PRODUCTS = [
     "sold": 168,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80&auto=format&fit=crop",
-    "description": "Fire-Boltt Watch 4 Pro — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Fire-Boltt Watch 4 Pro — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-11",
@@ -1090,7 +1090,7 @@ export const PRODUCTS = [
     "sold": 2298,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&q=80&auto=format&fit=crop",
-    "description": "boAt Watch Series 9 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "boAt Watch Series 9 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-12",
@@ -1105,7 +1105,7 @@ export const PRODUCTS = [
     "sold": 974,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600&q=80&auto=format&fit=crop",
-    "description": "Honor Watch GT 4 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Honor Watch GT 4 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-13",
@@ -1120,7 +1120,7 @@ export const PRODUCTS = [
     "sold": 1693,
     "stock": 6,
     "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80&auto=format&fit=crop",
-    "description": "Garmin ColorFit Pro 5 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Garmin ColorFit Pro 5 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-14",
@@ -1135,7 +1135,7 @@ export const PRODUCTS = [
     "sold": 1691,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&q=80&auto=format&fit=crop",
-    "description": "Fitbit Watch Fit 3 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Fitbit Watch Fit 3 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-15",
@@ -1150,7 +1150,7 @@ export const PRODUCTS = [
     "sold": 657,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1622434641406-a158123450f9?w=600&q=80&auto=format&fit=crop",
-    "description": "Colmi Watch 4 Pro — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Colmi Watch 4 Pro — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-16",
@@ -1165,7 +1165,7 @@ export const PRODUCTS = [
     "sold": 1932,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&q=80&auto=format&fit=crop",
-    "description": "Apple Galaxy Watch 6 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apple Galaxy Watch 6 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-17",
@@ -1180,7 +1180,7 @@ export const PRODUCTS = [
     "sold": 937,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80&auto=format&fit=crop",
-    "description": "Samsung Watch 2 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Samsung Watch 2 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-18",
@@ -1195,7 +1195,7 @@ export const PRODUCTS = [
     "sold": 289,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80&auto=format&fit=crop",
-    "description": "Amazfit Ultima Call Pro — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Amazfit Ultima Call Pro — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-19",
@@ -1210,7 +1210,7 @@ export const PRODUCTS = [
     "sold": 2201,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&q=80&auto=format&fit=crop",
-    "description": "Huawei Amazfit Bip 5 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Huawei Amazfit Bip 5 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-20",
@@ -1225,7 +1225,7 @@ export const PRODUCTS = [
     "sold": 736,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600&q=80&auto=format&fit=crop",
-    "description": "Xiaomi Fitbit Versa 4 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Xiaomi Fitbit Versa 4 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-21",
@@ -1240,7 +1240,7 @@ export const PRODUCTS = [
     "sold": 1784,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80&auto=format&fit=crop",
-    "description": "Realme Galaxy Watch 6 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Realme Galaxy Watch 6 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-22",
@@ -1255,7 +1255,7 @@ export const PRODUCTS = [
     "sold": 2099,
     "stock": 12,
     "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&q=80&auto=format&fit=crop",
-    "description": "Haylou Watch 2 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Haylou Watch 2 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-23",
@@ -1270,7 +1270,7 @@ export const PRODUCTS = [
     "sold": 1791,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1622434641406-a158123450f9?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Ultima Call Pro — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Ultima Call Pro — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-24",
@@ -1285,7 +1285,7 @@ export const PRODUCTS = [
     "sold": 812,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&q=80&auto=format&fit=crop",
-    "description": "Noise Amazfit Bip 5 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Noise Amazfit Bip 5 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-25",
@@ -1300,7 +1300,7 @@ export const PRODUCTS = [
     "sold": 1290,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80&auto=format&fit=crop",
-    "description": "Fire-Boltt Fitbit Versa 4 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Fire-Boltt Fitbit Versa 4 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-26",
@@ -1315,7 +1315,7 @@ export const PRODUCTS = [
     "sold": 1271,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80&auto=format&fit=crop",
-    "description": "boAt Galaxy Watch 6 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "boAt Galaxy Watch 6 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-27",
@@ -1330,7 +1330,7 @@ export const PRODUCTS = [
     "sold": 526,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600&q=80&auto=format&fit=crop",
-    "description": "Honor Watch 2 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Honor Watch 2 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-28",
@@ -1345,7 +1345,7 @@ export const PRODUCTS = [
     "sold": 717,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?w=600&q=80&auto=format&fit=crop",
-    "description": "Garmin Ultima Call Pro — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Garmin Ultima Call Pro — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-29",
@@ -1360,7 +1360,7 @@ export const PRODUCTS = [
     "sold": 1249,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80&auto=format&fit=crop",
-    "description": "Fitbit Amazfit Bip 5 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Fitbit Amazfit Bip 5 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "smartwatch-30",
@@ -1375,7 +1375,7 @@ export const PRODUCTS = [
     "sold": 1324,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=600&q=80&auto=format&fit=crop",
-    "description": "Colmi Fitbit Versa 4 — Smartwatch from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Colmi Fitbit Versa 4 — Smartwatch from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-01",
@@ -1390,7 +1390,7 @@ export const PRODUCTS = [
     "sold": 700,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80&auto=format&fit=crop",
-    "description": "JBL Flip 6 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "JBL Flip 6 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-02",
@@ -1405,7 +1405,7 @@ export const PRODUCTS = [
     "sold": 1377,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&q=80&auto=format&fit=crop",
-    "description": "Marshall Stanmore III — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Marshall Stanmore III — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-03",
@@ -1420,7 +1420,7 @@ export const PRODUCTS = [
     "sold": 925,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&q=80&auto=format&fit=crop",
-    "description": "Sony Boom 2 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sony Boom 2 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-04",
@@ -1435,7 +1435,7 @@ export const PRODUCTS = [
     "sold": 1951,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1589256469067-ea99122bbdc4?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Harman Onyx 7 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Harman Onyx 7 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-05",
@@ -1450,7 +1450,7 @@ export const PRODUCTS = [
     "sold": 2362,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1567598508481-65985588e295?w=600&q=80&auto=format&fit=crop",
-    "description": "Harman Kardon Mi Outdoor — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Harman Kardon Mi Outdoor — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-06",
@@ -1465,7 +1465,7 @@ export const PRODUCTS = [
     "sold": 609,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Bose Flip 6 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Bose Flip 6 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-07",
@@ -1480,7 +1480,7 @@ export const PRODUCTS = [
     "sold": 441,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1585298723682-7115561c51b7?w=600&q=80&auto=format&fit=crop",
-    "description": "Ultimate Ears Stanmore III — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ultimate Ears Stanmore III — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-08",
@@ -1495,7 +1495,7 @@ export const PRODUCTS = [
     "sold": 2126,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1512446816042-444d641267d4?w=600&q=80&auto=format&fit=crop",
-    "description": "Tribit Boom 2 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tribit Boom 2 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-09",
@@ -1510,7 +1510,7 @@ export const PRODUCTS = [
     "sold": 1874,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Mi Harman Onyx 7 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mi Harman Onyx 7 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-10",
@@ -1525,7 +1525,7 @@ export const PRODUCTS = [
     "sold": 2443,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Mi Outdoor — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Mi Outdoor — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-11",
@@ -1540,7 +1540,7 @@ export const PRODUCTS = [
     "sold": 2072,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Flip 6 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Flip 6 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-12",
@@ -1555,7 +1555,7 @@ export const PRODUCTS = [
     "sold": 1949,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1589256469067-ea99122bbdc4?w=600&q=80&auto=format&fit=crop",
-    "description": "Edifier Stanmore III — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Edifier Stanmore III — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-13",
@@ -1570,7 +1570,7 @@ export const PRODUCTS = [
     "sold": 2140,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1567598508481-65985588e295?w=600&q=80&auto=format&fit=crop",
-    "description": "Boat Boom 2 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boat Boom 2 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-14",
@@ -1585,7 +1585,7 @@ export const PRODUCTS = [
     "sold": 1175,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Portronics Harman Onyx 7 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Portronics Harman Onyx 7 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-15",
@@ -1600,7 +1600,7 @@ export const PRODUCTS = [
     "sold": 571,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1585298723682-7115561c51b7?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Mi Outdoor — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Mi Outdoor — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-16",
@@ -1615,7 +1615,7 @@ export const PRODUCTS = [
     "sold": 268,
     "stock": 31,
     "image": "https://images.unsplash.com/photo-1512446816042-444d641267d4?w=600&q=80&auto=format&fit=crop",
-    "description": "JBL Charge 5 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "JBL Charge 5 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-17",
@@ -1630,7 +1630,7 @@ export const PRODUCTS = [
     "sold": 852,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Marshall SRS-XB33 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Marshall SRS-XB33 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-18",
@@ -1645,7 +1645,7 @@ export const PRODUCTS = [
     "sold": 85,
     "stock": 59,
     "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&q=80&auto=format&fit=crop",
-    "description": "Sony Wonderboom 3 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sony Wonderboom 3 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-19",
@@ -1660,7 +1660,7 @@ export const PRODUCTS = [
     "sold": 1445,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Soundcore Echo Dot — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Soundcore Echo Dot — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-20",
@@ -1675,7 +1675,7 @@ export const PRODUCTS = [
     "sold": 1721,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1589256469067-ea99122bbdc4?w=600&q=80&auto=format&fit=crop",
-    "description": "Harman Kardon Boombox 3 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Harman Kardon Boombox 3 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-21",
@@ -1690,7 +1690,7 @@ export const PRODUCTS = [
     "sold": 908,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1567598508481-65985588e295?w=600&q=80&auto=format&fit=crop",
-    "description": "Bose Charge 5 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Bose Charge 5 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-22",
@@ -1705,7 +1705,7 @@ export const PRODUCTS = [
     "sold": 1381,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Ultimate Ears SRS-XB33 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ultimate Ears SRS-XB33 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-23",
@@ -1720,7 +1720,7 @@ export const PRODUCTS = [
     "sold": 1919,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1585298723682-7115561c51b7?w=600&q=80&auto=format&fit=crop",
-    "description": "Tribit Wonderboom 3 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tribit Wonderboom 3 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-24",
@@ -1735,7 +1735,7 @@ export const PRODUCTS = [
     "sold": 2429,
     "stock": 41,
     "image": "https://images.unsplash.com/photo-1512446816042-444d641267d4?w=600&q=80&auto=format&fit=crop",
-    "description": "Mi Echo Dot — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mi Echo Dot — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-25",
@@ -1750,7 +1750,7 @@ export const PRODUCTS = [
     "sold": 1896,
     "stock": 16,
     "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Boombox 3 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Boombox 3 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-26",
@@ -1765,7 +1765,7 @@ export const PRODUCTS = [
     "sold": 1343,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Charge 5 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Charge 5 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-27",
@@ -1780,7 +1780,7 @@ export const PRODUCTS = [
     "sold": 1731,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1589003077984-894e133dabab?w=600&q=80&auto=format&fit=crop",
-    "description": "Edifier SRS-XB33 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Edifier SRS-XB33 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-28",
@@ -1795,7 +1795,7 @@ export const PRODUCTS = [
     "sold": 218,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1589256469067-ea99122bbdc4?w=600&q=80&auto=format&fit=crop",
-    "description": "Boat Wonderboom 3 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boat Wonderboom 3 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-29",
@@ -1810,7 +1810,7 @@ export const PRODUCTS = [
     "sold": 169,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1567598508481-65985588e295?w=600&q=80&auto=format&fit=crop",
-    "description": "Portronics Echo Dot — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Portronics Echo Dot — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "speaker-30",
@@ -1825,7 +1825,7 @@ export const PRODUCTS = [
     "sold": 629,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker Boombox 3 — Bluetooth Speaker from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker Boombox 3 — Bluetooth Speaker from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-01",
@@ -1840,7 +1840,7 @@ export const PRODUCTS = [
     "sold": 897,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker PowerCore 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker PowerCore 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-02",
@@ -1855,7 +1855,7 @@ export const PRODUCTS = [
     "sold": 2492,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&q=80&auto=format&fit=crop",
-    "description": "Xiaomi Baseus 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Xiaomi Baseus 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-03",
@@ -1870,7 +1870,7 @@ export const PRODUCTS = [
     "sold": 1279,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1619489646924-b4fce76b1db5?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Joyroom 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Joyroom 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-04",
@@ -1885,7 +1885,7 @@ export const PRODUCTS = [
     "sold": 1542,
     "stock": 30,
     "image": "https://images.unsplash.com/photo-1601524909162-ae8725290836?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Romoss 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Romoss 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-05",
@@ -1900,7 +1900,7 @@ export const PRODUCTS = [
     "sold": 999,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=80&auto=format&fit=crop",
-    "description": "Samsung Awei 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Samsung Awei 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-06",
@@ -1915,7 +1915,7 @@ export const PRODUCTS = [
     "sold": 500,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1600490722773-35753aea6332?w=600&q=80&auto=format&fit=crop",
-    "description": "Realme PowerCore 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Realme PowerCore 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-07",
@@ -1930,7 +1930,7 @@ export const PRODUCTS = [
     "sold": 1759,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80&auto=format&fit=crop",
-    "description": "Joyroom Baseus 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Joyroom Baseus 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-08",
@@ -1945,7 +1945,7 @@ export const PRODUCTS = [
     "sold": 1725,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80&auto=format&fit=crop",
-    "description": "Remax Joyroom 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Remax Joyroom 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-09",
@@ -1960,7 +1960,7 @@ export const PRODUCTS = [
     "sold": 1888,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&q=80&auto=format&fit=crop",
-    "description": "Awei Romoss 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Awei Romoss 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-10",
@@ -1975,7 +1975,7 @@ export const PRODUCTS = [
     "sold": 1111,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&q=80&auto=format&fit=crop",
-    "description": "Hoco Awei 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Hoco Awei 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-11",
@@ -1990,7 +1990,7 @@ export const PRODUCTS = [
     "sold": 1789,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1619489646924-b4fce76b1db5?w=600&q=80&auto=format&fit=crop",
-    "description": "Ugreen PowerCore 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ugreen PowerCore 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-12",
@@ -2005,7 +2005,7 @@ export const PRODUCTS = [
     "sold": 359,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1601524909162-ae8725290836?w=600&q=80&auto=format&fit=crop",
-    "description": "Romoss Baseus 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Romoss Baseus 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-13",
@@ -2020,7 +2020,7 @@ export const PRODUCTS = [
     "sold": 1557,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=80&auto=format&fit=crop",
-    "description": "Pineng Joyroom 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Pineng Joyroom 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-14",
@@ -2035,7 +2035,7 @@ export const PRODUCTS = [
     "sold": 873,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1600490722773-35753aea6332?w=600&q=80&auto=format&fit=crop",
-    "description": "Mi Romoss 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mi Romoss 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-15",
@@ -2050,7 +2050,7 @@ export const PRODUCTS = [
     "sold": 1136,
     "stock": 40,
     "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80&auto=format&fit=crop",
-    "description": "Huawei Awei 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Huawei Awei 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-16",
@@ -2065,7 +2065,7 @@ export const PRODUCTS = [
     "sold": 1669,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80&auto=format&fit=crop",
-    "description": "Anker PowerCore 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anker PowerCore 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-17",
@@ -2080,7 +2080,7 @@ export const PRODUCTS = [
     "sold": 2015,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&q=80&auto=format&fit=crop",
-    "description": "Xiaomi Oraimo 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Xiaomi Oraimo 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-18",
@@ -2095,7 +2095,7 @@ export const PRODUCTS = [
     "sold": 1001,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&q=80&auto=format&fit=crop",
-    "description": "Baseus Remax 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Baseus Remax 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-19",
@@ -2110,7 +2110,7 @@ export const PRODUCTS = [
     "sold": 1413,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1619489646924-b4fce76b1db5?w=600&q=80&auto=format&fit=crop",
-    "description": "Oraimo Pineng 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Oraimo Pineng 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-20",
@@ -2125,7 +2125,7 @@ export const PRODUCTS = [
     "sold": 1863,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1601524909162-ae8725290836?w=600&q=80&auto=format&fit=crop",
-    "description": "Samsung Huawei 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Samsung Huawei 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-21",
@@ -2140,7 +2140,7 @@ export const PRODUCTS = [
     "sold": 1297,
     "stock": 12,
     "image": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=80&auto=format&fit=crop",
-    "description": "Realme PowerCore 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Realme PowerCore 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-22",
@@ -2155,7 +2155,7 @@ export const PRODUCTS = [
     "sold": 789,
     "stock": 18,
     "image": "https://images.unsplash.com/photo-1600490722773-35753aea6332?w=600&q=80&auto=format&fit=crop",
-    "description": "Joyroom Oraimo 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Joyroom Oraimo 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-23",
@@ -2170,7 +2170,7 @@ export const PRODUCTS = [
     "sold": 2153,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80&auto=format&fit=crop",
-    "description": "Remax Remax 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Remax Remax 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-24",
@@ -2185,7 +2185,7 @@ export const PRODUCTS = [
     "sold": 936,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80&auto=format&fit=crop",
-    "description": "Awei Pineng 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Awei Pineng 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-25",
@@ -2200,7 +2200,7 @@ export const PRODUCTS = [
     "sold": 1128,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&q=80&auto=format&fit=crop",
-    "description": "Hoco Huawei 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Hoco Huawei 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-26",
@@ -2215,7 +2215,7 @@ export const PRODUCTS = [
     "sold": 522,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&q=80&auto=format&fit=crop",
-    "description": "Ugreen PowerCore 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ugreen PowerCore 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-27",
@@ -2230,7 +2230,7 @@ export const PRODUCTS = [
     "sold": 2356,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1619489646924-b4fce76b1db5?w=600&q=80&auto=format&fit=crop",
-    "description": "Romoss Oraimo 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Romoss Oraimo 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-28",
@@ -2245,7 +2245,7 @@ export const PRODUCTS = [
     "sold": 215,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1601524909162-ae8725290836?w=600&q=80&auto=format&fit=crop",
-    "description": "Pineng Remax 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Pineng Remax 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-29",
@@ -2260,7 +2260,7 @@ export const PRODUCTS = [
     "sold": 1646,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=80&auto=format&fit=crop",
-    "description": "Mi Pineng 20000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mi Pineng 20000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "powerbank-30",
@@ -2275,7 +2275,7 @@ export const PRODUCTS = [
     "sold": 616,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1600490722773-35753aea6332?w=600&q=80&auto=format&fit=crop",
-    "description": "Huawei Huawei 10000 — Power Bank from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Huawei Huawei 10000 — Power Bank from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-01",
@@ -2290,7 +2290,7 @@ export const PRODUCTS = [
     "sold": 490,
     "stock": 40,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Classic Cotton Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Classic Cotton Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-02",
@@ -2305,7 +2305,7 @@ export const PRODUCTS = [
     "sold": 929,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Polo T-Shirt — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Polo T-Shirt — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-03",
@@ -2320,7 +2320,7 @@ export const PRODUCTS = [
     "sold": 2415,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Solid Colour Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Solid Colour Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-04",
@@ -2335,7 +2335,7 @@ export const PRODUCTS = [
     "sold": 411,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Half Sleeve Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Half Sleeve Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-05",
@@ -2350,7 +2350,7 @@ export const PRODUCTS = [
     "sold": 648,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Grameen Uniqlo Casual Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Grameen Uniqlo Casual Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-06",
@@ -2365,7 +2365,7 @@ export const PRODUCTS = [
     "sold": 1850,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Classic Cotton Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Classic Cotton Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-07",
@@ -2380,7 +2380,7 @@ export const PRODUCTS = [
     "sold": 1163,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Polo T-Shirt — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Polo T-Shirt — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-08",
@@ -2395,7 +2395,7 @@ export const PRODUCTS = [
     "sold": 1088,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Solid Colour Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Solid Colour Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-09",
@@ -2410,7 +2410,7 @@ export const PRODUCTS = [
     "sold": 815,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Half Sleeve Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Half Sleeve Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-10",
@@ -2425,7 +2425,7 @@ export const PRODUCTS = [
     "sold": 1093,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Casual Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Casual Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-11",
@@ -2440,7 +2440,7 @@ export const PRODUCTS = [
     "sold": 2442,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Classic Cotton Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Classic Cotton Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-12",
@@ -2455,7 +2455,7 @@ export const PRODUCTS = [
     "sold": 1924,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Polo T-Shirt — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Polo T-Shirt — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-13",
@@ -2470,7 +2470,7 @@ export const PRODUCTS = [
     "sold": 2216,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Solid Colour Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Solid Colour Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-14",
@@ -2485,7 +2485,7 @@ export const PRODUCTS = [
     "sold": 1325,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&q=80&auto=format&fit=crop",
-    "description": "Trendy Half Sleeve Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Trendy Half Sleeve Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-15",
@@ -2500,7 +2500,7 @@ export const PRODUCTS = [
     "sold": 2361,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Mens Club Casual Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mens Club Casual Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-16",
@@ -2515,7 +2515,7 @@ export const PRODUCTS = [
     "sold": 1108,
     "stock": 41,
     "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Graphic Print Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Graphic Print Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-17",
@@ -2530,7 +2530,7 @@ export const PRODUCTS = [
     "sold": 1816,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Oversized Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Oversized Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-18",
@@ -2545,7 +2545,7 @@ export const PRODUCTS = [
     "sold": 2019,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye V-Neck Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye V-Neck Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-19",
@@ -2560,7 +2560,7 @@ export const PRODUCTS = [
     "sold": 433,
     "stock": 59,
     "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Full Sleeve Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Full Sleeve Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-20",
@@ -2575,7 +2575,7 @@ export const PRODUCTS = [
     "sold": 1645,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Grameen Uniqlo Sports Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Grameen Uniqlo Sports Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-21",
@@ -2590,7 +2590,7 @@ export const PRODUCTS = [
     "sold": 1038,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Graphic Print Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Graphic Print Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-22",
@@ -2605,7 +2605,7 @@ export const PRODUCTS = [
     "sold": 9,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Oversized Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Oversized Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-23",
@@ -2620,7 +2620,7 @@ export const PRODUCTS = [
     "sold": 2128,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan V-Neck Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan V-Neck Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-24",
@@ -2635,7 +2635,7 @@ export const PRODUCTS = [
     "sold": 216,
     "stock": 18,
     "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Full Sleeve Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Full Sleeve Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-25",
@@ -2650,7 +2650,7 @@ export const PRODUCTS = [
     "sold": 1990,
     "stock": 12,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Sports Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Sports Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-26",
@@ -2665,7 +2665,7 @@ export const PRODUCTS = [
     "sold": 653,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Graphic Print Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Graphic Print Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-27",
@@ -2680,7 +2680,7 @@ export const PRODUCTS = [
     "sold": 469,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Oversized Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Oversized Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-28",
@@ -2695,7 +2695,7 @@ export const PRODUCTS = [
     "sold": 1200,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity V-Neck Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity V-Neck Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-29",
@@ -2710,7 +2710,7 @@ export const PRODUCTS = [
     "sold": 1939,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Trendy Full Sleeve Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Trendy Full Sleeve Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "tshirt-30",
@@ -2725,7 +2725,7 @@ export const PRODUCTS = [
     "sold": 2460,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&q=80&auto=format&fit=crop",
-    "description": "Mens Club Sports Tee — T-Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mens Club Sports Tee — T-Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-01",
@@ -2740,7 +2740,7 @@ export const PRODUCTS = [
     "sold": 1704,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Formal Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Formal Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-02",
@@ -2755,7 +2755,7 @@ export const PRODUCTS = [
     "sold": 1163,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Denim Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Denim Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-03",
@@ -2770,7 +2770,7 @@ export const PRODUCTS = [
     "sold": 2010,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Slim Fit Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Slim Fit Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-04",
@@ -2785,7 +2785,7 @@ export const PRODUCTS = [
     "sold": 2265,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Solid Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Solid Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-05",
@@ -2800,7 +2800,7 @@ export const PRODUCTS = [
     "sold": 777,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Business Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Business Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-06",
@@ -2815,7 +2815,7 @@ export const PRODUCTS = [
     "sold": 1687,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Formal Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Formal Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-07",
@@ -2830,7 +2830,7 @@ export const PRODUCTS = [
     "sold": 1566,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1564859228273-274232fdb516?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Denim Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Denim Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-08",
@@ -2845,7 +2845,7 @@ export const PRODUCTS = [
     "sold": 628,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Slim Fit Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Slim Fit Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-09",
@@ -2860,7 +2860,7 @@ export const PRODUCTS = [
     "sold": 1364,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Solid Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Solid Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-10",
@@ -2875,7 +2875,7 @@ export const PRODUCTS = [
     "sold": 1876,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Business Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Business Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-11",
@@ -2890,7 +2890,7 @@ export const PRODUCTS = [
     "sold": 637,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Formal Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Formal Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-12",
@@ -2905,7 +2905,7 @@ export const PRODUCTS = [
     "sold": 1633,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Denim Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Denim Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-13",
@@ -2920,7 +2920,7 @@ export const PRODUCTS = [
     "sold": 2190,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&q=80&auto=format&fit=crop",
-    "description": "Gentle Park Slim Fit Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gentle Park Slim Fit Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-14",
@@ -2935,7 +2935,7 @@ export const PRODUCTS = [
     "sold": 2003,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Solid Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Solid Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-15",
@@ -2950,7 +2950,7 @@ export const PRODUCTS = [
     "sold": 1182,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1564859228273-274232fdb516?w=600&q=80&auto=format&fit=crop",
-    "description": "Raymond Business Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Raymond Business Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-16",
@@ -2965,7 +2965,7 @@ export const PRODUCTS = [
     "sold": 416,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Casual Check Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Casual Check Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-17",
@@ -2980,7 +2980,7 @@ export const PRODUCTS = [
     "sold": 1333,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Linen Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Linen Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-18",
@@ -2995,7 +2995,7 @@ export const PRODUCTS = [
     "sold": 1005,
     "stock": 38,
     "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Regular Fit Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Regular Fit Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-19",
@@ -3010,7 +3010,7 @@ export const PRODUCTS = [
     "sold": 722,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Half Sleeve Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Half Sleeve Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-20",
@@ -3025,7 +3025,7 @@ export const PRODUCTS = [
     "sold": 2043,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Party Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Party Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-21",
@@ -3040,7 +3040,7 @@ export const PRODUCTS = [
     "sold": 1050,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Casual Check Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Casual Check Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-22",
@@ -3055,7 +3055,7 @@ export const PRODUCTS = [
     "sold": 2243,
     "stock": 15,
     "image": "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Linen Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Linen Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-23",
@@ -3070,7 +3070,7 @@ export const PRODUCTS = [
     "sold": 1230,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1564859228273-274232fdb516?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Regular Fit Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Regular Fit Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-24",
@@ -3085,7 +3085,7 @@ export const PRODUCTS = [
     "sold": 1242,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Half Sleeve Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Half Sleeve Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-25",
@@ -3100,7 +3100,7 @@ export const PRODUCTS = [
     "sold": 1567,
     "stock": 41,
     "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Party Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Party Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-26",
@@ -3115,7 +3115,7 @@ export const PRODUCTS = [
     "sold": 94,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Casual Check Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Casual Check Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-27",
@@ -3130,7 +3130,7 @@ export const PRODUCTS = [
     "sold": 205,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Linen Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Linen Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-28",
@@ -3145,7 +3145,7 @@ export const PRODUCTS = [
     "sold": 947,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&q=80&auto=format&fit=crop",
-    "description": "Gentle Park Regular Fit Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gentle Park Regular Fit Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-29",
@@ -3160,7 +3160,7 @@ export const PRODUCTS = [
     "sold": 1031,
     "stock": 48,
     "image": "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Half Sleeve Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Half Sleeve Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "shirt-30",
@@ -3175,7 +3175,7 @@ export const PRODUCTS = [
     "sold": 565,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=600&q=80&auto=format&fit=crop",
-    "description": "Raymond Party Shirt — Shirt from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Raymond Party Shirt — Shirt from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-01",
@@ -3190,7 +3190,7 @@ export const PRODUCTS = [
     "sold": 1810,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Slim Fit Jeans — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Slim Fit Jeans — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-02",
@@ -3205,7 +3205,7 @@ export const PRODUCTS = [
     "sold": 1213,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Formal Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Formal Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-03",
@@ -3220,7 +3220,7 @@ export const PRODUCTS = [
     "sold": 2214,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Denim Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Denim Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-04",
@@ -3235,7 +3235,7 @@ export const PRODUCTS = [
     "sold": 1057,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Slim Chino — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Slim Chino — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-05",
@@ -3250,7 +3250,7 @@ export const PRODUCTS = [
     "sold": 1392,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Track Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Track Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-06",
@@ -3265,7 +3265,7 @@ export const PRODUCTS = [
     "sold": 929,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Slim Fit Jeans — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Slim Fit Jeans — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-07",
@@ -3280,7 +3280,7 @@ export const PRODUCTS = [
     "sold": 2287,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1584865288642-42078afe6942?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Formal Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Formal Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-08",
@@ -3295,7 +3295,7 @@ export const PRODUCTS = [
     "sold": 511,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Denim Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Denim Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-09",
@@ -3310,7 +3310,7 @@ export const PRODUCTS = [
     "sold": 1565,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Slim Chino — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Slim Chino — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-10",
@@ -3325,7 +3325,7 @@ export const PRODUCTS = [
     "sold": 1936,
     "stock": 6,
     "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Track Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Track Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-11",
@@ -3340,7 +3340,7 @@ export const PRODUCTS = [
     "sold": 911,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80&auto=format&fit=crop",
-    "description": "Gentle Park Slim Fit Jeans — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gentle Park Slim Fit Jeans — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-12",
@@ -3355,7 +3355,7 @@ export const PRODUCTS = [
     "sold": 1242,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Formal Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Formal Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-13",
@@ -3370,7 +3370,7 @@ export const PRODUCTS = [
     "sold": 1251,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80&auto=format&fit=crop",
-    "description": "Arrow Denim Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Arrow Denim Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-14",
@@ -3385,7 +3385,7 @@ export const PRODUCTS = [
     "sold": 1596,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600&q=80&auto=format&fit=crop",
-    "description": "Lee Slim Chino — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Lee Slim Chino — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-15",
@@ -3400,7 +3400,7 @@ export const PRODUCTS = [
     "sold": 2217,
     "stock": 31,
     "image": "https://images.unsplash.com/photo-1584865288642-42078afe6942?w=600&q=80&auto=format&fit=crop",
-    "description": "Levis Track Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Levis Track Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-16",
@@ -3415,7 +3415,7 @@ export const PRODUCTS = [
     "sold": 410,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Regular Jeans — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Regular Jeans — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-17",
@@ -3430,7 +3430,7 @@ export const PRODUCTS = [
     "sold": 139,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Cargo Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Cargo Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-18",
@@ -3445,7 +3445,7 @@ export const PRODUCTS = [
     "sold": 1490,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Cotton Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Cotton Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-19",
@@ -3460,7 +3460,7 @@ export const PRODUCTS = [
     "sold": 1474,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Casual Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Casual Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-20",
@@ -3475,7 +3475,7 @@ export const PRODUCTS = [
     "sold": 1867,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Linen Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Linen Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-21",
@@ -3490,7 +3490,7 @@ export const PRODUCTS = [
     "sold": 92,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Regular Jeans — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Regular Jeans — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-22",
@@ -3505,7 +3505,7 @@ export const PRODUCTS = [
     "sold": 2317,
     "stock": 18,
     "image": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Cargo Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Cargo Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-23",
@@ -3520,7 +3520,7 @@ export const PRODUCTS = [
     "sold": 889,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1584865288642-42078afe6942?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Cotton Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Cotton Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-24",
@@ -3535,7 +3535,7 @@ export const PRODUCTS = [
     "sold": 2446,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1552902865-b72c031ac5ea?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Casual Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Casual Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-25",
@@ -3550,7 +3550,7 @@ export const PRODUCTS = [
     "sold": 2217,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Linen Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Linen Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-26",
@@ -3565,7 +3565,7 @@ export const PRODUCTS = [
     "sold": 544,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80&auto=format&fit=crop",
-    "description": "Gentle Park Regular Jeans — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gentle Park Regular Jeans — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-27",
@@ -3580,7 +3580,7 @@ export const PRODUCTS = [
     "sold": 69,
     "stock": 16,
     "image": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Cargo Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Cargo Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-28",
@@ -3595,7 +3595,7 @@ export const PRODUCTS = [
     "sold": 470,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&q=80&auto=format&fit=crop",
-    "description": "Arrow Cotton Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Arrow Cotton Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-29",
@@ -3610,7 +3610,7 @@ export const PRODUCTS = [
     "sold": 2436,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&q=80&auto=format&fit=crop",
-    "description": "Lee Casual Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Lee Casual Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "pant-30",
@@ -3625,7 +3625,7 @@ export const PRODUCTS = [
     "sold": 2140,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1475178626620-a4d074967452?w=600&q=80&auto=format&fit=crop",
-    "description": "Levis Linen Pant — Pant from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Levis Linen Pant — Pant from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-01",
@@ -3640,7 +3640,7 @@ export const PRODUCTS = [
     "sold": 1966,
     "stock": 59,
     "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Pullover Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Pullover Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-02",
@@ -3655,7 +3655,7 @@ export const PRODUCTS = [
     "sold": 1821,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Fleece Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Fleece Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-03",
@@ -3670,7 +3670,7 @@ export const PRODUCTS = [
     "sold": 521,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Sports Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Sports Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-04",
@@ -3685,7 +3685,7 @@ export const PRODUCTS = [
     "sold": 1565,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Printed Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Printed Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-05",
@@ -3700,7 +3700,7 @@ export const PRODUCTS = [
     "sold": 411,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Premium Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Premium Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-06",
@@ -3715,7 +3715,7 @@ export const PRODUCTS = [
     "sold": 2263,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Pullover Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Pullover Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-07",
@@ -3730,7 +3730,7 @@ export const PRODUCTS = [
     "sold": 1699,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1608744882201-52a7f7f3dd60?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Fleece Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Fleece Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-08",
@@ -3745,7 +3745,7 @@ export const PRODUCTS = [
     "sold": 1285,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Sports Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Sports Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-09",
@@ -3760,7 +3760,7 @@ export const PRODUCTS = [
     "sold": 1947,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80&auto=format&fit=crop",
-    "description": "H&M Printed Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "H&M Printed Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-10",
@@ -3775,7 +3775,7 @@ export const PRODUCTS = [
     "sold": 1531,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600&q=80&auto=format&fit=crop",
-    "description": "Nike Premium Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Nike Premium Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-11",
@@ -3790,7 +3790,7 @@ export const PRODUCTS = [
     "sold": 2305,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80&auto=format&fit=crop",
-    "description": "Adidas Pullover Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Adidas Pullover Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-12",
@@ -3805,7 +3805,7 @@ export const PRODUCTS = [
     "sold": 1737,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=600&q=80&auto=format&fit=crop",
-    "description": "Puma Fleece Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Puma Fleece Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-13",
@@ -3820,7 +3820,7 @@ export const PRODUCTS = [
     "sold": 1284,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Sports Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Sports Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-14",
@@ -3835,7 +3835,7 @@ export const PRODUCTS = [
     "sold": 1980,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Printed Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Printed Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-15",
@@ -3850,7 +3850,7 @@ export const PRODUCTS = [
     "sold": 475,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1608744882201-52a7f7f3dd60?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Premium Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Premium Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-16",
@@ -3865,7 +3865,7 @@ export const PRODUCTS = [
     "sold": 2302,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Zip-Up Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Zip-Up Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-17",
@@ -3880,7 +3880,7 @@ export const PRODUCTS = [
     "sold": 112,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Graphic Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Graphic Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-18",
@@ -3895,7 +3895,7 @@ export const PRODUCTS = [
     "sold": 743,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Winter Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Winter Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-19",
@@ -3910,7 +3910,7 @@ export const PRODUCTS = [
     "sold": 30,
     "stock": 16,
     "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Slim Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Slim Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-20",
@@ -3925,7 +3925,7 @@ export const PRODUCTS = [
     "sold": 586,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Street Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Street Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-21",
@@ -3940,7 +3940,7 @@ export const PRODUCTS = [
     "sold": 886,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Zip-Up Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Zip-Up Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-22",
@@ -3955,7 +3955,7 @@ export const PRODUCTS = [
     "sold": 1333,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Graphic Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Graphic Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-23",
@@ -3970,7 +3970,7 @@ export const PRODUCTS = [
     "sold": 642,
     "stock": 15,
     "image": "https://images.unsplash.com/photo-1608744882201-52a7f7f3dd60?w=600&q=80&auto=format&fit=crop",
-    "description": "Easy Winter Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Easy Winter Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-24",
@@ -3985,7 +3985,7 @@ export const PRODUCTS = [
     "sold": 1819,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80&auto=format&fit=crop",
-    "description": "H&M Slim Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "H&M Slim Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-25",
@@ -4000,7 +4000,7 @@ export const PRODUCTS = [
     "sold": 887,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&q=80&auto=format&fit=crop",
-    "description": "Nike Street Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Nike Street Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-26",
@@ -4015,7 +4015,7 @@ export const PRODUCTS = [
     "sold": 2434,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600&q=80&auto=format&fit=crop",
-    "description": "Adidas Zip-Up Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Adidas Zip-Up Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-27",
@@ -4030,7 +4030,7 @@ export const PRODUCTS = [
     "sold": 2459,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&q=80&auto=format&fit=crop",
-    "description": "Puma Graphic Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Puma Graphic Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-28",
@@ -4045,7 +4045,7 @@ export const PRODUCTS = [
     "sold": 567,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=600&q=80&auto=format&fit=crop",
-    "description": "Texmart Winter Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Texmart Winter Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-29",
@@ -4060,7 +4060,7 @@ export const PRODUCTS = [
     "sold": 1768,
     "stock": 16,
     "image": "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80&auto=format&fit=crop",
-    "description": "Infinity Slim Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Infinity Slim Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "hoodie-30",
@@ -4075,7 +4075,7 @@ export const PRODUCTS = [
     "sold": 2293,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Street Hoodie — Hoodie from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Street Hoodie — Hoodie from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-01",
@@ -4090,7 +4090,7 @@ export const PRODUCTS = [
     "sold": 178,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Denim Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Denim Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-02",
@@ -4105,7 +4105,7 @@ export const PRODUCTS = [
     "sold": 2363,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Windbreaker — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Windbreaker — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-03",
@@ -4120,7 +4120,7 @@ export const PRODUCTS = [
     "sold": 476,
     "stock": 30,
     "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Rain Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Rain Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-04",
@@ -4135,7 +4135,7 @@ export const PRODUCTS = [
     "sold": 1889,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Formal Blazer — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Formal Blazer — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-05",
@@ -4150,7 +4150,7 @@ export const PRODUCTS = [
     "sold": 438,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Warm Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Warm Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-06",
@@ -4165,7 +4165,7 @@ export const PRODUCTS = [
     "sold": 1275,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Denim Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Denim Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-07",
@@ -4180,7 +4180,7 @@ export const PRODUCTS = [
     "sold": 2095,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Windbreaker — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Windbreaker — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-08",
@@ -4195,7 +4195,7 @@ export const PRODUCTS = [
     "sold": 1436,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1551489186-cf8726f514f8?w=600&q=80&auto=format&fit=crop",
-    "description": "Nike Rain Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Nike Rain Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-09",
@@ -4210,7 +4210,7 @@ export const PRODUCTS = [
     "sold": 972,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80&auto=format&fit=crop",
-    "description": "Adidas Formal Blazer — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Adidas Formal Blazer — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-10",
@@ -4225,7 +4225,7 @@ export const PRODUCTS = [
     "sold": 313,
     "stock": 16,
     "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=600&q=80&auto=format&fit=crop",
-    "description": "Puma Warm Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Puma Warm Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-11",
@@ -4240,7 +4240,7 @@ export const PRODUCTS = [
     "sold": 2314,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80&auto=format&fit=crop",
-    "description": "North Face Denim Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "North Face Denim Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-12",
@@ -4255,7 +4255,7 @@ export const PRODUCTS = [
     "sold": 1328,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&q=80&auto=format&fit=crop",
-    "description": "Columbia Windbreaker — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Columbia Windbreaker — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-13",
@@ -4270,7 +4270,7 @@ export const PRODUCTS = [
     "sold": 1925,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=80&auto=format&fit=crop",
-    "description": "H&M Rain Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "H&M Rain Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-14",
@@ -4285,7 +4285,7 @@ export const PRODUCTS = [
     "sold": 1446,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=600&q=80&auto=format&fit=crop",
-    "description": "Zara Formal Blazer — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Zara Formal Blazer — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-15",
@@ -4300,7 +4300,7 @@ export const PRODUCTS = [
     "sold": 1515,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Warm Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Warm Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-16",
@@ -4315,7 +4315,7 @@ export const PRODUCTS = [
     "sold": 374,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1551489186-cf8726f514f8?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Leather Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Leather Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-17",
@@ -4330,7 +4330,7 @@ export const PRODUCTS = [
     "sold": 173,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Puffer Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Puffer Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-18",
@@ -4345,7 +4345,7 @@ export const PRODUCTS = [
     "sold": 2483,
     "stock": 35,
     "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=600&q=80&auto=format&fit=crop",
-    "description": "Richman Sports Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Richman Sports Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-19",
@@ -4360,7 +4360,7 @@ export const PRODUCTS = [
     "sold": 1411,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Hooded Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Hooded Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-20",
@@ -4375,7 +4375,7 @@ export const PRODUCTS = [
     "sold": 1798,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Light Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Light Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-21",
@@ -4390,7 +4390,7 @@ export const PRODUCTS = [
     "sold": 1163,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Leather Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Leather Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-22",
@@ -4405,7 +4405,7 @@ export const PRODUCTS = [
     "sold": 1375,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Puffer Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Puffer Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-23",
@@ -4420,7 +4420,7 @@ export const PRODUCTS = [
     "sold": 1037,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?w=600&q=80&auto=format&fit=crop",
-    "description": "Nike Sports Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Nike Sports Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-24",
@@ -4435,7 +4435,7 @@ export const PRODUCTS = [
     "sold": 620,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1551489186-cf8726f514f8?w=600&q=80&auto=format&fit=crop",
-    "description": "Adidas Hooded Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Adidas Hooded Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-25",
@@ -4450,7 +4450,7 @@ export const PRODUCTS = [
     "sold": 1275,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80&auto=format&fit=crop",
-    "description": "Puma Light Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Puma Light Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-26",
@@ -4465,7 +4465,7 @@ export const PRODUCTS = [
     "sold": 352,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1520975954732-35dd22299614?w=600&q=80&auto=format&fit=crop",
-    "description": "North Face Leather Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "North Face Leather Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-27",
@@ -4480,7 +4480,7 @@ export const PRODUCTS = [
     "sold": 528,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80&auto=format&fit=crop",
-    "description": "Columbia Puffer Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Columbia Puffer Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-28",
@@ -4495,7 +4495,7 @@ export const PRODUCTS = [
     "sold": 2161,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&q=80&auto=format&fit=crop",
-    "description": "H&M Sports Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "H&M Sports Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-29",
@@ -4510,7 +4510,7 @@ export const PRODUCTS = [
     "sold": 1490,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600&q=80&auto=format&fit=crop",
-    "description": "Zara Hooded Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Zara Hooded Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jacket-30",
@@ -4525,7 +4525,7 @@ export const PRODUCTS = [
     "sold": 1996,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1548126032-079a0fb0099d?w=600&q=80&auto=format&fit=crop",
-    "description": "Dorjibari Light Jacket — Jacket from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Dorjibari Light Jacket — Jacket from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-01",
@@ -4540,7 +4540,7 @@ export const PRODUCTS = [
     "sold": 419,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Jamdani Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Jamdani Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-02",
@@ -4555,7 +4555,7 @@ export const PRODUCTS = [
     "sold": 159,
     "stock": 47,
     "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Saree Muslin Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Saree Muslin Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-03",
@@ -4570,7 +4570,7 @@ export const PRODUCTS = [
     "sold": 1548,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80&auto=format&fit=crop",
-    "description": "Jamdani Georgette Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Jamdani Georgette Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-04",
@@ -4585,7 +4585,7 @@ export const PRODUCTS = [
     "sold": 683,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80&auto=format&fit=crop",
-    "description": "Monipuri Half Silk Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Monipuri Half Silk Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-05",
@@ -4600,7 +4600,7 @@ export const PRODUCTS = [
     "sold": 977,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?w=600&q=80&auto=format&fit=crop",
-    "description": "Muslin Handloom Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Muslin Handloom Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-06",
@@ -4615,7 +4615,7 @@ export const PRODUCTS = [
     "sold": 963,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Silk Saree Jamdani Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Silk Saree Jamdani Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-07",
@@ -4630,7 +4630,7 @@ export const PRODUCTS = [
     "sold": 799,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80&auto=format&fit=crop",
-    "description": "Cotton Saree Muslin Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cotton Saree Muslin Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-08",
@@ -4645,7 +4645,7 @@ export const PRODUCTS = [
     "sold": 1159,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Georgette Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Georgette Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-09",
@@ -4660,7 +4660,7 @@ export const PRODUCTS = [
     "sold": 822,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Half Silk Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Half Silk Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-10",
@@ -4675,7 +4675,7 @@ export const PRODUCTS = [
     "sold": 1973,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Handloom Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Handloom Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-11",
@@ -4690,7 +4690,7 @@ export const PRODUCTS = [
     "sold": 2118,
     "stock": 59,
     "image": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Handloom Jamdani Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Handloom Jamdani Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-12",
@@ -4705,7 +4705,7 @@ export const PRODUCTS = [
     "sold": 1845,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Silk Muslin Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Silk Muslin Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-13",
@@ -4720,7 +4720,7 @@ export const PRODUCTS = [
     "sold": 914,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Benarasi Georgette Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Benarasi Georgette Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-14",
@@ -4735,7 +4735,7 @@ export const PRODUCTS = [
     "sold": 223,
     "stock": 30,
     "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Katan Half Silk Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Katan Half Silk Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-15",
@@ -4750,7 +4750,7 @@ export const PRODUCTS = [
     "sold": 1540,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80&auto=format&fit=crop",
-    "description": "Georgette Handloom Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Georgette Handloom Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-16",
@@ -4765,7 +4765,7 @@ export const PRODUCTS = [
     "sold": 1378,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Tangail Cotton Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Tangail Cotton Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-17",
@@ -4780,7 +4780,7 @@ export const PRODUCTS = [
     "sold": 1940,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Saree Silk Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Saree Silk Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-18",
@@ -4795,7 +4795,7 @@ export const PRODUCTS = [
     "sold": 26,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=600&q=80&auto=format&fit=crop",
-    "description": "Jamdani Cotton Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Jamdani Cotton Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-19",
@@ -4810,7 +4810,7 @@ export const PRODUCTS = [
     "sold": 2498,
     "stock": 38,
     "image": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80&auto=format&fit=crop",
-    "description": "Monipuri Printed Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Monipuri Printed Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-20",
@@ -4825,7 +4825,7 @@ export const PRODUCTS = [
     "sold": 504,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80&auto=format&fit=crop",
-    "description": "Muslin Designer Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Muslin Designer Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-21",
@@ -4840,7 +4840,7 @@ export const PRODUCTS = [
     "sold": 262,
     "stock": 12,
     "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?w=600&q=80&auto=format&fit=crop",
-    "description": "Silk Saree Tangail Cotton Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Silk Saree Tangail Cotton Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-22",
@@ -4855,7 +4855,7 @@ export const PRODUCTS = [
     "sold": 2115,
     "stock": 41,
     "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Cotton Saree Silk Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cotton Saree Silk Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-23",
@@ -4870,7 +4870,7 @@ export const PRODUCTS = [
     "sold": 1450,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Cotton Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Cotton Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-24",
@@ -4885,7 +4885,7 @@ export const PRODUCTS = [
     "sold": 2149,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Printed Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Printed Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-25",
@@ -4900,7 +4900,7 @@ export const PRODUCTS = [
     "sold": 2084,
     "stock": 40,
     "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Designer Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Designer Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-26",
@@ -4915,7 +4915,7 @@ export const PRODUCTS = [
     "sold": 1589,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Handloom Tangail Cotton Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Handloom Tangail Cotton Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-27",
@@ -4930,7 +4930,7 @@ export const PRODUCTS = [
     "sold": 1417,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Silk Silk Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Silk Silk Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-28",
@@ -4945,7 +4945,7 @@ export const PRODUCTS = [
     "sold": 1366,
     "stock": 13,
     "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Benarasi Cotton Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Benarasi Cotton Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-29",
@@ -4960,7 +4960,7 @@ export const PRODUCTS = [
     "sold": 722,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1610030469668-8e9f641aaf27?w=600&q=80&auto=format&fit=crop",
-    "description": "Katan Printed Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Katan Printed Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "saree-30",
@@ -4975,7 +4975,7 @@ export const PRODUCTS = [
     "sold": 751,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Georgette Designer Saree — Saree from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Georgette Designer Saree — Saree from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-01",
@@ -4990,7 +4990,7 @@ export const PRODUCTS = [
     "sold": 156,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Cotton Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Cotton Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-02",
@@ -5005,7 +5005,7 @@ export const PRODUCTS = [
     "sold": 1297,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Printed Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Printed Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-03",
@@ -5020,7 +5020,7 @@ export const PRODUCTS = [
     "sold": 1042,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Chiffon Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Chiffon Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-04",
@@ -5035,7 +5035,7 @@ export const PRODUCTS = [
     "sold": 200,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Party Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Party Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-05",
@@ -5050,7 +5050,7 @@ export const PRODUCTS = [
     "sold": 1794,
     "stock": 30,
     "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Festive Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Festive Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-06",
@@ -5065,7 +5065,7 @@ export const PRODUCTS = [
     "sold": 770,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Cotton Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Cotton Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-07",
@@ -5080,7 +5080,7 @@ export const PRODUCTS = [
     "sold": 1097,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Printed Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Printed Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-08",
@@ -5095,7 +5095,7 @@ export const PRODUCTS = [
     "sold": 744,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Chiffon Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Chiffon Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-09",
@@ -5110,7 +5110,7 @@ export const PRODUCTS = [
     "sold": 1215,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Party Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Party Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-10",
@@ -5125,7 +5125,7 @@ export const PRODUCTS = [
     "sold": 1823,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=600&q=80&auto=format&fit=crop",
-    "description": "Anzara Festive Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anzara Festive Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-11",
@@ -5140,7 +5140,7 @@ export const PRODUCTS = [
     "sold": 1786,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&q=80&auto=format&fit=crop",
-    "description": "Kay Kraft Cotton Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Kay Kraft Cotton Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-12",
@@ -5155,7 +5155,7 @@ export const PRODUCTS = [
     "sold": 1668,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Printed Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Printed Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-13",
@@ -5170,7 +5170,7 @@ export const PRODUCTS = [
     "sold": 132,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Chiffon Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Chiffon Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-14",
@@ -5185,7 +5185,7 @@ export const PRODUCTS = [
     "sold": 522,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Party Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Party Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-15",
@@ -5200,7 +5200,7 @@ export const PRODUCTS = [
     "sold": 2328,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80&auto=format&fit=crop",
-    "description": "Chittagong Festive Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Chittagong Festive Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-16",
@@ -5215,7 +5215,7 @@ export const PRODUCTS = [
     "sold": 1528,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Silk Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Silk Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-17",
@@ -5230,7 +5230,7 @@ export const PRODUCTS = [
     "sold": 1635,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Embroidered Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Embroidered Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-18",
@@ -5245,7 +5245,7 @@ export const PRODUCTS = [
     "sold": 767,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Designer Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Designer Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-19",
@@ -5260,7 +5260,7 @@ export const PRODUCTS = [
     "sold": 1071,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Daily Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Daily Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-20",
@@ -5275,7 +5275,7 @@ export const PRODUCTS = [
     "sold": 2016,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Salwar Kameez — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Salwar Kameez — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-21",
@@ -5290,7 +5290,7 @@ export const PRODUCTS = [
     "sold": 1828,
     "stock": 10,
     "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Silk Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Silk Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-22",
@@ -5305,7 +5305,7 @@ export const PRODUCTS = [
     "sold": 1428,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Embroidered Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Embroidered Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-23",
@@ -5320,7 +5320,7 @@ export const PRODUCTS = [
     "sold": 650,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Designer Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Designer Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-24",
@@ -5335,7 +5335,7 @@ export const PRODUCTS = [
     "sold": 1485,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Daily Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Daily Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-25",
@@ -5350,7 +5350,7 @@ export const PRODUCTS = [
     "sold": 974,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80&auto=format&fit=crop",
-    "description": "Anzara Salwar Kameez — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anzara Salwar Kameez — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-26",
@@ -5365,7 +5365,7 @@ export const PRODUCTS = [
     "sold": 1919,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93?w=600&q=80&auto=format&fit=crop",
-    "description": "Kay Kraft Silk Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Kay Kraft Silk Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-27",
@@ -5380,7 +5380,7 @@ export const PRODUCTS = [
     "sold": 274,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Embroidered Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Embroidered Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-28",
@@ -5395,7 +5395,7 @@ export const PRODUCTS = [
     "sold": 1687,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Designer Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Designer Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-29",
@@ -5410,7 +5410,7 @@ export const PRODUCTS = [
     "sold": 1303,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Daily Three Piece — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Daily Three Piece — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "threepiece-30",
@@ -5425,7 +5425,7 @@ export const PRODUCTS = [
     "sold": 530,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600&q=80&auto=format&fit=crop",
-    "description": "Chittagong Salwar Kameez — Three Piece from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Chittagong Salwar Kameez — Three Piece from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-01",
@@ -5440,7 +5440,7 @@ export const PRODUCTS = [
     "sold": 533,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Cotton Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Cotton Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-02",
@@ -5455,7 +5455,7 @@ export const PRODUCTS = [
     "sold": 2127,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Embroidered Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Embroidered Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-03",
@@ -5470,7 +5470,7 @@ export const PRODUCTS = [
     "sold": 928,
     "stock": 27,
     "image": "https://images.unsplash.com/photo-1495385794356-15371f348c31?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Designer Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Designer Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-04",
@@ -5485,7 +5485,7 @@ export const PRODUCTS = [
     "sold": 328,
     "stock": 21,
     "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Daily Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Daily Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-05",
@@ -5500,7 +5500,7 @@ export const PRODUCTS = [
     "sold": 1245,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Premium Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Premium Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-06",
@@ -5515,7 +5515,7 @@ export const PRODUCTS = [
     "sold": 2383,
     "stock": 14,
     "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Cotton Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Cotton Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-07",
@@ -5530,7 +5530,7 @@ export const PRODUCTS = [
     "sold": 1387,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1554412933-514a83d2f3c8?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Embroidered Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Embroidered Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-08",
@@ -5545,7 +5545,7 @@ export const PRODUCTS = [
     "sold": 337,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Designer Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Designer Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-09",
@@ -5560,7 +5560,7 @@ export const PRODUCTS = [
     "sold": 868,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80&auto=format&fit=crop",
-    "description": "Anzara Daily Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anzara Daily Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-10",
@@ -5575,7 +5575,7 @@ export const PRODUCTS = [
     "sold": 2239,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&q=80&auto=format&fit=crop",
-    "description": "Kay Kraft Premium Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Kay Kraft Premium Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-11",
@@ -5590,7 +5590,7 @@ export const PRODUCTS = [
     "sold": 1668,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1495385794356-15371f348c31?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Cotton Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Cotton Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-12",
@@ -5605,7 +5605,7 @@ export const PRODUCTS = [
     "sold": 1707,
     "stock": 35,
     "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Embroidered Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Embroidered Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-13",
@@ -5620,7 +5620,7 @@ export const PRODUCTS = [
     "sold": 1312,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Designer Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Designer Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-14",
@@ -5635,7 +5635,7 @@ export const PRODUCTS = [
     "sold": 1522,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Daily Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Daily Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-15",
@@ -5650,7 +5650,7 @@ export const PRODUCTS = [
     "sold": 1100,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1554412933-514a83d2f3c8?w=600&q=80&auto=format&fit=crop",
-    "description": "Chittagong Premium Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Chittagong Premium Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-16",
@@ -5665,7 +5665,7 @@ export const PRODUCTS = [
     "sold": 1578,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Silk Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Silk Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-17",
@@ -5680,7 +5680,7 @@ export const PRODUCTS = [
     "sold": 659,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Long Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Long Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-18",
@@ -5695,7 +5695,7 @@ export const PRODUCTS = [
     "sold": 657,
     "stock": 36,
     "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Casual Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Casual Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-19",
@@ -5710,7 +5710,7 @@ export const PRODUCTS = [
     "sold": 2042,
     "stock": 6,
     "image": "https://images.unsplash.com/photo-1495385794356-15371f348c31?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Georgette Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Georgette Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-20",
@@ -5725,7 +5725,7 @@ export const PRODUCTS = [
     "sold": 991,
     "stock": 18,
     "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Festive Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Festive Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-21",
@@ -5740,7 +5740,7 @@ export const PRODUCTS = [
     "sold": 2452,
     "stock": 58,
     "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Silk Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Silk Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-22",
@@ -5755,7 +5755,7 @@ export const PRODUCTS = [
     "sold": 445,
     "stock": 32,
     "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Sailor Long Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Sailor Long Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-23",
@@ -5770,7 +5770,7 @@ export const PRODUCTS = [
     "sold": 1656,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1554412933-514a83d2f3c8?w=600&q=80&auto=format&fit=crop",
-    "description": "Artisan Casual Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Artisan Casual Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-24",
@@ -5785,7 +5785,7 @@ export const PRODUCTS = [
     "sold": 1489,
     "stock": 40,
     "image": "https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&q=80&auto=format&fit=crop",
-    "description": "Anzara Georgette Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Anzara Georgette Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-25",
@@ -5800,7 +5800,7 @@ export const PRODUCTS = [
     "sold": 2257,
     "stock": 22,
     "image": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80&auto=format&fit=crop",
-    "description": "Kay Kraft Festive Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Kay Kraft Festive Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-26",
@@ -5815,7 +5815,7 @@ export const PRODUCTS = [
     "sold": 532,
     "stock": 11,
     "image": "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Silk Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Silk Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-27",
@@ -5830,7 +5830,7 @@ export const PRODUCTS = [
     "sold": 1502,
     "stock": 53,
     "image": "https://images.unsplash.com/photo-1495385794356-15371f348c31?w=600&q=80&auto=format&fit=crop",
-    "description": "Tangail Long Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Tangail Long Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-28",
@@ -5845,7 +5845,7 @@ export const PRODUCTS = [
     "sold": 169,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Casual Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Casual Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-29",
@@ -5860,7 +5860,7 @@ export const PRODUCTS = [
     "sold": 2132,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Georgette Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Georgette Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "kurti-30",
@@ -5875,7 +5875,7 @@ export const PRODUCTS = [
     "sold": 1309,
     "stock": 15,
     "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80&auto=format&fit=crop",
-    "description": "Chittagong Festive Kurti — Kurti from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Chittagong Festive Kurti — Kurti from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-01",
@@ -5890,7 +5890,7 @@ export const PRODUCTS = [
     "sold": 2436,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Leather Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Leather Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-02",
@@ -5905,7 +5905,7 @@ export const PRODUCTS = [
     "sold": 2310,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Crossbody Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Crossbody Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-03",
@@ -5920,7 +5920,7 @@ export const PRODUCTS = [
     "sold": 453,
     "stock": 31,
     "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Designer Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Designer Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-04",
@@ -5935,7 +5935,7 @@ export const PRODUCTS = [
     "sold": 114,
     "stock": 43,
     "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=80&auto=format&fit=crop",
-    "description": "Gucci Daily Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gucci Daily Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-05",
@@ -5950,7 +5950,7 @@ export const PRODUCTS = [
     "sold": 2374,
     "stock": 41,
     "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&q=80&auto=format&fit=crop",
-    "description": "Louis Vuitton Travel Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Louis Vuitton Travel Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-06",
@@ -5965,7 +5965,7 @@ export const PRODUCTS = [
     "sold": 2152,
     "stock": 45,
     "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&q=80&auto=format&fit=crop",
-    "description": "Zara Leather Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Zara Leather Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-07",
@@ -5980,7 +5980,7 @@ export const PRODUCTS = [
     "sold": 997,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80&auto=format&fit=crop",
-    "description": "H&M Crossbody Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "H&M Crossbody Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-08",
@@ -5995,7 +5995,7 @@ export const PRODUCTS = [
     "sold": 1811,
     "stock": 25,
     "image": "https://images.unsplash.com/photo-1590739225287-bd31519780c3?w=600&q=80&auto=format&fit=crop",
-    "description": "Charles & Keith Designer Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Charles & Keith Designer Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-09",
@@ -6010,7 +6010,7 @@ export const PRODUCTS = [
     "sold": 2060,
     "stock": 54,
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80&auto=format&fit=crop",
-    "description": "Aldo Daily Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aldo Daily Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-10",
@@ -6025,7 +6025,7 @@ export const PRODUCTS = [
     "sold": 260,
     "stock": 50,
     "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80&auto=format&fit=crop",
-    "description": "Bata Travel Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Bata Travel Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-11",
@@ -6040,7 +6040,7 @@ export const PRODUCTS = [
     "sold": 1964,
     "stock": 38,
     "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=80&auto=format&fit=crop",
-    "description": "Apex Leather Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apex Leather Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-12",
@@ -6055,7 +6055,7 @@ export const PRODUCTS = [
     "sold": 2188,
     "stock": 26,
     "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Leather Crossbody Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Leather Crossbody Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-13",
@@ -6070,7 +6070,7 @@ export const PRODUCTS = [
     "sold": 1087,
     "stock": 44,
     "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Designer Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Designer Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-14",
@@ -6085,7 +6085,7 @@ export const PRODUCTS = [
     "sold": 1227,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Daily Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Daily Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-15",
@@ -6100,7 +6100,7 @@ export const PRODUCTS = [
     "sold": 854,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Travel Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Travel Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-16",
@@ -6115,7 +6115,7 @@ export const PRODUCTS = [
     "sold": 1125,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1590739225287-bd31519780c3?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Tote Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Tote Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-17",
@@ -6130,7 +6130,7 @@ export const PRODUCTS = [
     "sold": 1621,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Clutch Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Clutch Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-18",
@@ -6145,7 +6145,7 @@ export const PRODUCTS = [
     "sold": 177,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80&auto=format&fit=crop",
-    "description": "Cats Eye Casual Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Cats Eye Casual Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-19",
@@ -6160,7 +6160,7 @@ export const PRODUCTS = [
     "sold": 1055,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=80&auto=format&fit=crop",
-    "description": "Gucci Premium Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gucci Premium Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-20",
@@ -6175,7 +6175,7 @@ export const PRODUCTS = [
     "sold": 2307,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=80&auto=format&fit=crop",
-    "description": "Louis Vuitton Sling Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Louis Vuitton Sling Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-21",
@@ -6190,7 +6190,7 @@ export const PRODUCTS = [
     "sold": 985,
     "stock": 20,
     "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&q=80&auto=format&fit=crop",
-    "description": "Zara Tote Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Zara Tote Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-22",
@@ -6205,7 +6205,7 @@ export const PRODUCTS = [
     "sold": 958,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&q=80&auto=format&fit=crop",
-    "description": "H&M Clutch Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "H&M Clutch Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-23",
@@ -6220,7 +6220,7 @@ export const PRODUCTS = [
     "sold": 568,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80&auto=format&fit=crop",
-    "description": "Charles & Keith Casual Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Charles & Keith Casual Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-24",
@@ -6235,7 +6235,7 @@ export const PRODUCTS = [
     "sold": 1953,
     "stock": 35,
     "image": "https://images.unsplash.com/photo-1590739225287-bd31519780c3?w=600&q=80&auto=format&fit=crop",
-    "description": "Aldo Premium Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aldo Premium Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-25",
@@ -6250,7 +6250,7 @@ export const PRODUCTS = [
     "sold": 1174,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80&auto=format&fit=crop",
-    "description": "Bata Sling Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Bata Sling Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-26",
@@ -6265,7 +6265,7 @@ export const PRODUCTS = [
     "sold": 956,
     "stock": 39,
     "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80&auto=format&fit=crop",
-    "description": "Apex Tote Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apex Tote Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-27",
@@ -6280,7 +6280,7 @@ export const PRODUCTS = [
     "sold": 722,
     "stock": 31,
     "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Leather Clutch Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Leather Clutch Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-28",
@@ -6295,7 +6295,7 @@ export const PRODUCTS = [
     "sold": 1631,
     "stock": 55,
     "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Casual Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Casual Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-29",
@@ -6310,7 +6310,7 @@ export const PRODUCTS = [
     "sold": 1190,
     "stock": 7,
     "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?w=600&q=80&auto=format&fit=crop",
-    "description": "Yellow Premium Handbag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Yellow Premium Handbag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "handbag-30",
@@ -6325,7 +6325,7 @@ export const PRODUCTS = [
     "sold": 1377,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&q=80&auto=format&fit=crop",
-    "description": "Ecstasy Sling Bag — Handbag from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Ecstasy Sling Bag — Handbag from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-01",
@@ -6340,7 +6340,7 @@ export const PRODUCTS = [
     "sold": 554,
     "stock": 59,
     "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Gold Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Gold Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-02",
@@ -6355,7 +6355,7 @@ export const PRODUCTS = [
     "sold": 1359,
     "stock": 15,
     "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80&auto=format&fit=crop",
-    "description": "Diamond World Pearl Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Diamond World Pearl Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-03",
@@ -6370,7 +6370,7 @@ export const PRODUCTS = [
     "sold": 62,
     "stock": 52,
     "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80&auto=format&fit=crop",
-    "description": "Jewellery House Gold Ring — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Jewellery House Gold Ring — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-04",
@@ -6385,7 +6385,7 @@ export const PRODUCTS = [
     "sold": 796,
     "stock": 16,
     "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80&auto=format&fit=crop",
-    "description": "Gold House Gold Chain — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gold House Gold Chain — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-05",
@@ -6400,7 +6400,7 @@ export const PRODUCTS = [
     "sold": 1756,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Kundan Set — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Kundan Set — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-06",
@@ -6415,7 +6415,7 @@ export const PRODUCTS = [
     "sold": 580,
     "stock": 35,
     "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Gold Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Gold Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-07",
@@ -6430,7 +6430,7 @@ export const PRODUCTS = [
     "sold": 969,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Pearl Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Pearl Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-08",
@@ -6445,7 +6445,7 @@ export const PRODUCTS = [
     "sold": 2351,
     "stock": 5,
     "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=600&q=80&auto=format&fit=crop",
-    "description": "Apan Jewellers Gold Ring — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apan Jewellers Gold Ring — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-09",
@@ -6460,7 +6460,7 @@ export const PRODUCTS = [
     "sold": 489,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80&auto=format&fit=crop",
-    "description": "Venus Gold Chain — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Venus Gold Chain — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-10",
@@ -6475,7 +6475,7 @@ export const PRODUCTS = [
     "sold": 1278,
     "stock": 49,
     "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80&auto=format&fit=crop",
-    "description": "Alankar Kundan Set — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Alankar Kundan Set — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-11",
@@ -6490,7 +6490,7 @@ export const PRODUCTS = [
     "sold": 909,
     "stock": 19,
     "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80&auto=format&fit=crop",
-    "description": "Naz Jewellers Gold Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Naz Jewellers Gold Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-12",
@@ -6505,7 +6505,7 @@ export const PRODUCTS = [
     "sold": 2486,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80&auto=format&fit=crop",
-    "description": "Apex Jewellers Pearl Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apex Jewellers Pearl Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-13",
@@ -6520,7 +6520,7 @@ export const PRODUCTS = [
     "sold": 2206,
     "stock": 56,
     "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Jewellers Gold Ring — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Jewellers Gold Ring — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-14",
@@ -6535,7 +6535,7 @@ export const PRODUCTS = [
     "sold": 2445,
     "stock": 60,
     "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600&q=80&auto=format&fit=crop",
-    "description": "Chittagong Jewellers Gold Chain — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Chittagong Jewellers Gold Chain — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-15",
@@ -6550,7 +6550,7 @@ export const PRODUCTS = [
     "sold": 1486,
     "stock": 9,
     "image": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Jewellers Kundan Set — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Jewellers Kundan Set — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-16",
@@ -6565,7 +6565,7 @@ export const PRODUCTS = [
     "sold": 2075,
     "stock": 17,
     "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=600&q=80&auto=format&fit=crop",
-    "description": "Aarong Silver Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Aarong Silver Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-17",
@@ -6580,7 +6580,7 @@ export const PRODUCTS = [
     "sold": 2136,
     "stock": 33,
     "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80&auto=format&fit=crop",
-    "description": "Diamond World Gold Bangles — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Diamond World Gold Bangles — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-18",
@@ -6595,7 +6595,7 @@ export const PRODUCTS = [
     "sold": 377,
     "stock": 37,
     "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80&auto=format&fit=crop",
-    "description": "Jewellery House Diamond Ring — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Jewellery House Diamond Ring — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-19",
@@ -6610,7 +6610,7 @@ export const PRODUCTS = [
     "sold": 1706,
     "stock": 34,
     "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80&auto=format&fit=crop",
-    "description": "Gold House Silver Chain — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Gold House Silver Chain — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-20",
@@ -6625,7 +6625,7 @@ export const PRODUCTS = [
     "sold": 1267,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80&auto=format&fit=crop",
-    "description": "Boutiques Temple Jewellery — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Boutiques Temple Jewellery — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-21",
@@ -6640,7 +6640,7 @@ export const PRODUCTS = [
     "sold": 897,
     "stock": 42,
     "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80&auto=format&fit=crop",
-    "description": "Le Reve Silver Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Le Reve Silver Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-22",
@@ -6655,7 +6655,7 @@ export const PRODUCTS = [
     "sold": 2221,
     "stock": 8,
     "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600&q=80&auto=format&fit=crop",
-    "description": "Deshi Gold Bangles — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Deshi Gold Bangles — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-23",
@@ -6670,7 +6670,7 @@ export const PRODUCTS = [
     "sold": 134,
     "stock": 23,
     "image": "https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?w=600&q=80&auto=format&fit=crop",
-    "description": "Apan Jewellers Diamond Ring — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apan Jewellers Diamond Ring — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-24",
@@ -6685,7 +6685,7 @@ export const PRODUCTS = [
     "sold": 1726,
     "stock": 28,
     "image": "https://images.unsplash.com/photo-1602173574767-37ac01994b2a?w=600&q=80&auto=format&fit=crop",
-    "description": "Venus Silver Chain — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Venus Silver Chain — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-25",
@@ -6700,7 +6700,7 @@ export const PRODUCTS = [
     "sold": 1551,
     "stock": 29,
     "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&q=80&auto=format&fit=crop",
-    "description": "Alankar Temple Jewellery — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Alankar Temple Jewellery — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-26",
@@ -6715,7 +6715,7 @@ export const PRODUCTS = [
     "sold": 549,
     "stock": 46,
     "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&q=80&auto=format&fit=crop",
-    "description": "Naz Jewellers Silver Necklace — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Naz Jewellers Silver Necklace — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-27",
@@ -6730,7 +6730,7 @@ export const PRODUCTS = [
     "sold": 1614,
     "stock": 38,
     "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&q=80&auto=format&fit=crop",
-    "description": "Apex Jewellers Gold Bangles — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Apex Jewellers Gold Bangles — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-28",
@@ -6745,7 +6745,7 @@ export const PRODUCTS = [
     "sold": 98,
     "stock": 24,
     "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&q=80&auto=format&fit=crop",
-    "description": "Mirpur Jewellers Diamond Ring — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Mirpur Jewellers Diamond Ring — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-29",
@@ -6760,7 +6760,7 @@ export const PRODUCTS = [
     "sold": 1558,
     "stock": 57,
     "image": "https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&q=80&auto=format&fit=crop",
-    "description": "Chittagong Jewellers Silver Chain — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Chittagong Jewellers Silver Chain — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   },
   {
     "id": "jewellery-30",
@@ -6775,7 +6775,7 @@ export const PRODUCTS = [
     "sold": 777,
     "stock": 51,
     "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=600&q=80&auto=format&fit=crop",
-    "description": "Rajshahi Jewellers Temple Jewellery — Jewellery from NexaMart. Best online shop in Bangladesh. Cash on delivery available."
+    "description": "Rajshahi Jewellers Temple Jewellery — Jewellery from RS Smart Mart. Best online shop in Bangladesh. Cash on delivery available."
   }
 ];
 
