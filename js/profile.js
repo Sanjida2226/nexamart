@@ -174,7 +174,7 @@ export function renderProfile() {
 
     <section class="profile-card">
       <h3>Logout</h3>
-      <p class="meta">Sign out of your NexaMart account on this device.</p>
+      <p class="meta">Sign out of your RS Smart Mart account on this device.</p>
       <button id="pfLogout" class="secondary">Logout</button>
     </section>
 
