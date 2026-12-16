@@ -826,8 +826,8 @@ function renderAbout() {
   const app = findElement("#app");
   app.innerHTML = `<div class="animate-page about-page">
     <div class="about-hero">
-      <h2>About NexaMart</h2>
-      <p>NexaMart is a Bangladeshi online store — 450 products across 15 categories, honest Taka prices, and cash on delivery to every district. We started with one simple idea: good shopping should be easy for everyone, on any phone.</p>
+      <h2>About RS Smart Mart</h2>
+      <p>RS Smart Mart is a Bangladeshi online store — 450 products across 15 categories, honest Taka prices, and cash on delivery to every district. We started with one simple idea: good shopping should be easy for everyone, on any phone.</p>
     </div>
     <div class="about-grid">
       <div class="about-card"><b>🛍️ 450+ products</b><p>Fashion, gadgets, home and more — 15 categories, 30 products in each.</p></div>
