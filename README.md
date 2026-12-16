@@ -1,6 +1,6 @@
 <div align="center">
 
-# NexaMart — a modern online store for Bangladesh
+# RS Smart Mart — a modern online store for Bangladesh
 
 **Shop smart. Live better.** 450 products, Flash Sale, wishlist, quick view
 and cash on delivery — with 20% off your first order with code `BLACK20`.
@@ -13,12 +13,12 @@ and cash on delivery — with 20% off your first order with code `BLACK20`.
 
 ---
 
-## What is NexaMart?
+## What is RS Smart Mart?
 
-NexaMart is a full Daraz/WooCommerce-style online store, built to work in
+RS Smart Mart is a full Daraz/WooCommerce-style online store, built to work in
 VS Code with no npm, no build step and no frameworks — just plain HTML,
 plain CSS and vanilla JavaScript. Login, orders and Admin use Firebase
-(project ShopNest, free plan), exactly like ShopNest. The shop still shows
+(project RS Collection Shop, free plan), exactly like RS Collection Shop. The shop still shows
 products even if Firebase cannot be reached.
 
 ## Features
@@ -88,7 +88,7 @@ modules, and that only works over Live Server (or any web server).
 - **Logo:** the header uses a text wordmark for now. When your logo
   image is ready, put the file next to `index.html` (for example
   `logo.png`) and replace the `.logo-text` part in `index.html`
-  with `<img src="logo.png" alt="NexaMart" />`.
+  with `<img src="logo.png" alt="RS Smart Mart" />`.
 
 ## Login and Admin
 
@@ -107,7 +107,7 @@ modules, and that only works over Live Server (or any web server).
 ## Firestore rules
 
 This store needs the rules in `firestore.rules` (same rules as
-ShopNest). In Firebase Console → Firestore Database → Rules, paste
+RS Collection Shop). In Firebase Console → Firestore Database → Rules, paste
 the whole file and press **Publish**. Without this, Seed and orders
 fail with "Missing or insufficient permissions".
 
