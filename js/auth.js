@@ -89,7 +89,7 @@ function findElement(selector) {
 export function openAuth(mode, message) {
   authMode = mode;
   findElement("#authTitle").textContent = mode === "login" ? "Login" : "Sign Up";
-  findElement("#authMsg").textContent = message || (mode === "login" ? "Login to your NexaMart account" : "Create a NexaMart account");
+  findElement("#authMsg").textContent = message || (mode === "login" ? "Login to your RS Smart Mart account" : "Create a RS Smart Mart account");
   // The name box only matters when signing up, so hide it for login.
   findElement("#authName").style.display = mode === "signup" ? "block" : "none";
   findElement("#authSubmit").textContent = mode === "login" ? "Login" : "Sign Up";
@@ -371,12 +371,12 @@ const DECO_BAG = `<svg class="deco-float d1" width="30" height="30" viewBox="0 0
 const DECO_CART = `<svg class="deco-float d2" width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3h2l2.4 12.4A2 2 0 0 0 9.4 17h7.9a2 2 0 0 0 2-1.6L21 7H6" stroke="#14532d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="21" r="1.6" fill="#14532d"/><circle cx="18" cy="21" r="1.6" fill="#14532d"/></svg>`;
 const DECO_STAR = `<svg class="deco-float d3" width="22" height="22" viewBox="0 0 24 24" fill="#ec4899" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>`;
 
-// The NexaMart wordmark inside its graphic card, with the
+// The RS Smart Mart wordmark inside its graphic card, with the
 // floating decorations around it. Used on the welcome and
 // login pages, where the logo has room to breathe.
 // (A logo image file will replace this wordmark later.)
 function logoGraphicCardHtml() {
-  return `<div class="logo-graphic-card">${DECO_BAG}${DECO_CART}${DECO_STAR}<div class="logo-wordmark">NexaMart<small>SHOP SMART • LIVE BETTER</small></div></div>`;
+  return `<div class="logo-graphic-card">${DECO_BAG}${DECO_CART}${DECO_STAR}<div class="logo-wordmark">RS Smart Mart<small>SHOP SMART • LIVE BETTER</small></div></div>`;
 }
 
 // Make text safe to put into the page.
@@ -402,7 +402,7 @@ export function renderWelcomePage(onChange) {
     <div class="welcome-hero">
       <div class="welcome-left">
         ${logoGraphicCardHtml()}
-        <h1>Welcome to NexaMart</h1>
+        <h1>Welcome to RS Smart Mart</h1>
         <p>Shop Smart. Live Better. — Best prices in Bangladesh, cash on delivery, and 20% off your first order with code BLACK20.</p>
         <button class="choice-btn" id="welcomeUserBtn">👤 User Login</button>
         <button class="choice-btn admin" id="welcomeAdminBtn">🛡️ Admin Login</button>
@@ -432,7 +432,7 @@ export function renderUserLoginPage(onChange) {
         <a class="login-back" href="#/">← Back</a>
         ${logoGraphicCardHtml()}
         <h1 id="pageAuthTitle">Welcome back!</h1>
-        <p class="sub">Login to your NexaMart account to shop and track orders.</p>
+        <p class="sub">Login to your RS Smart Mart account to shop and track orders.</p>
         <label>Email<input id="pageAuthEmail" type="email" name="email" autocomplete="username" placeholder="you@example.com" /></label>
         <label>Password<input id="pageAuthPassword" type="password" name="password" autocomplete="current-password" placeholder="Password (min 6 characters)" /></label>
         <label id="pageAuthNameLabel" style="display:none">Your name<input id="pageAuthName" type="text" name="name" autocomplete="name" placeholder="Your name" /></label>
@@ -440,13 +440,13 @@ export function renderUserLoginPage(onChange) {
         <button class="link-btn" id="pageAuthToggle">No account? Sign up</button>
         <p id="pageAuthError" class="error"></p>
       </div>
-      <div class="login-banner-wrap"><img class="login-banner-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000&q=80&auto=format&fit=crop" alt="NexaMart store" width="1000" height="1200" loading="lazy" decoding="async" onerror="this.style.display='none'" /></div>
+      <div class="login-banner-wrap"><img class="login-banner-img" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000&q=80&auto=format&fit=crop" alt="RS Smart Mart store" width="1000" height="1200" loading="lazy" decoding="async" onerror="this.style.display='none'" /></div>
     </div>
   </div>`;
   findElement("#pageAuthToggle").onclick = () => {
     pageAuthMode = pageAuthMode === "login" ? "signup" : "login";
     const signup = pageAuthMode === "signup";
-    findElement("#pageAuthTitle").textContent = signup ? "Join NexaMart!" : "Welcome back!";
+    findElement("#pageAuthTitle").textContent = signup ? "Join RS Smart Mart!" : "Welcome back!";
     findElement("#pageAuthNameLabel").style.display = signup ? "block" : "none";
     findElement("#pageAuthSubmit").textContent = signup ? "Create Account" : "Login";
     findElement("#pageAuthToggle").textContent = signup ? "Have an account? Login" : "No account? Sign up";
